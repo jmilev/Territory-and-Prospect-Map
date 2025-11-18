@@ -1,0 +1,5903 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_0f2170718980e9c5669f8b34022672b9 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+    <script src="https://cdn.jsdelivr.net/npm/leaflet-search@2.9.7/dist/leaflet-search.min.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet-search@2.9.7/dist/leaflet-search.min.css"/>
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_0f2170718980e9c5669f8b34022672b9" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_0f2170718980e9c5669f8b34022672b9 = L.map(
+                "map_0f2170718980e9c5669f8b34022672b9",
+                {
+                    center: [35.4483203, -80.8299755],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 10,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_1fb4cf0dee5cf51498ac69629fdf5cff = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_1fb4cf0dee5cf51498ac69629fdf5cff.addTo(map_0f2170718980e9c5669f8b34022672b9);
+        
+    
+            var feature_group_fc2d0aad82434b7e2f3d8a745701e397 = L.featureGroup(
+                {
+}
+            );
+        
+    
+            var marker_b08bbe48141df62ba3bdc1ffa68e853a = L.marker(
+                [35.4483203, -80.8299755],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_7510dc9eafdcb3ebeb24bcfde5a9dc59 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e6dcdb122b8274b2b1a116fbaab56af6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1d2d14a16e71b8b6defdd432cb0000d2 = $(`<div id="html_1d2d14a16e71b8b6defdd432cb0000d2" style="width: 100.0%; height: 100.0%;">     <b>AMBASSADOR CHRISTIAN SCHOOL</b><br>     Adviser: Chrissy Williamsen<br>     Yearbook Time: 10:55-11:45 Monday, 1:30-2:20 Tuesday     </div>`)[0];
+                popup_e6dcdb122b8274b2b1a116fbaab56af6.setContent(html_1d2d14a16e71b8b6defdd432cb0000d2);
+            
+        
+
+        marker_b08bbe48141df62ba3bdc1ffa68e853a.bindPopup(popup_e6dcdb122b8274b2b1a116fbaab56af6)
+        ;
+
+        
+    
+    
+            marker_b08bbe48141df62ba3bdc1ffa68e853a.bindTooltip(
+                `<div>
+                     AMBASSADOR CHRISTIAN SCHOOL
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_b08bbe48141df62ba3bdc1ffa68e853a.setIcon(icon_7510dc9eafdcb3ebeb24bcfde5a9dc59);
+            
+    
+            var marker_e76518ee1c4b2291deb3469706103cef = L.marker(
+                [35.7834283, -80.8872753],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_c2d615126d0120d8be814449ef0bd7f7 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_cca2c71b811486df37a42a1b09fdc598 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d00dbbb5599bb37841d3efb973ad16e5 = $(`<div id="html_d00dbbb5599bb37841d3efb973ad16e5" style="width: 100.0%; height: 100.0%;">     <b>AMERICAN RENAISSANCE SCHOOL</b><br>     Adviser: Kara Sipes<br>     Yearbook Time: N/A     </div>`)[0];
+                popup_cca2c71b811486df37a42a1b09fdc598.setContent(html_d00dbbb5599bb37841d3efb973ad16e5);
+            
+        
+
+        marker_e76518ee1c4b2291deb3469706103cef.bindPopup(popup_cca2c71b811486df37a42a1b09fdc598)
+        ;
+
+        
+    
+    
+            marker_e76518ee1c4b2291deb3469706103cef.bindTooltip(
+                `<div>
+                     AMERICAN RENAISSANCE SCHOOL
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_e76518ee1c4b2291deb3469706103cef.setIcon(icon_c2d615126d0120d8be814449ef0bd7f7);
+            
+    
+            var marker_88ede5215e8c28e222e3cdb9f76f2396 = L.marker(
+                [35.0298568, -80.8268013],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_c41b95510f690c1df4d2bad02b4419cb = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_7dfbf816202cbe90f6e0b6aa57a1105c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_29fa827f1c9aea8a895415516e07ea35 = $(`<div id="html_29fa827f1c9aea8a895415516e07ea35" style="width: 100.0%; height: 100.0%;">     <b>ARDREY KELL HIGH SCHOOL</b><br>     Adviser: Kelly Schueneman<br>     Yearbook Time: 10:45-12:30     </div>`)[0];
+                popup_7dfbf816202cbe90f6e0b6aa57a1105c.setContent(html_29fa827f1c9aea8a895415516e07ea35);
+            
+        
+
+        marker_88ede5215e8c28e222e3cdb9f76f2396.bindPopup(popup_7dfbf816202cbe90f6e0b6aa57a1105c)
+        ;
+
+        
+    
+    
+            marker_88ede5215e8c28e222e3cdb9f76f2396.bindTooltip(
+                `<div>
+                     ARDREY KELL HIGH SCHOOL
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_88ede5215e8c28e222e3cdb9f76f2396.setIcon(icon_c41b95510f690c1df4d2bad02b4419cb);
+            
+    
+            var marker_6f5fd93b4f4898a0b74d4c064ff57bec = L.marker(
+                [35.4355709, -80.7650329],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_620f83f9e83e18a506aa057633ad6c27 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f01ca86dc114800243964afb653a6928 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_40334935bdaa21ae5cf6f42fb05f83ff = $(`<div id="html_40334935bdaa21ae5cf6f42fb05f83ff" style="width: 100.0%; height: 100.0%;">     <b>BONNIE CONE LEADERSHIP ACADEMY 7-12 CAMPUS</b><br>     Adviser: Christy Hinkelman<br>     Yearbook Time: 9:05-10:35     </div>`)[0];
+                popup_f01ca86dc114800243964afb653a6928.setContent(html_40334935bdaa21ae5cf6f42fb05f83ff);
+            
+        
+
+        marker_6f5fd93b4f4898a0b74d4c064ff57bec.bindPopup(popup_f01ca86dc114800243964afb653a6928)
+        ;
+
+        
+    
+    
+            marker_6f5fd93b4f4898a0b74d4c064ff57bec.bindTooltip(
+                `<div>
+                     BONNIE CONE LEADERSHIP ACADEMY 7-12 CAMPUS
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_6f5fd93b4f4898a0b74d4c064ff57bec.setIcon(icon_620f83f9e83e18a506aa057633ad6c27);
+            
+    
+            var marker_f8e63b7258ef7379294d20525710c1ce = L.marker(
+                [35.4340156, -80.7640279],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_aad4443ca3b4ff984dd1844732f151d8 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_2d8016fbc16f2bc74ba41b418ce4fdde = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_231be45eca81e55a5b0170a6d646912b = $(`<div id="html_231be45eca81e55a5b0170a6d646912b" style="width: 100.0%; height: 100.0%;">     <b>BONNIE CONE LEADERSHIP ACADEMY K-6</b><br>     Adviser: Olivia Schultz<br>     Yearbook Time: Anytime     </div>`)[0];
+                popup_2d8016fbc16f2bc74ba41b418ce4fdde.setContent(html_231be45eca81e55a5b0170a6d646912b);
+            
+        
+
+        marker_f8e63b7258ef7379294d20525710c1ce.bindPopup(popup_2d8016fbc16f2bc74ba41b418ce4fdde)
+        ;
+
+        
+    
+    
+            marker_f8e63b7258ef7379294d20525710c1ce.bindTooltip(
+                `<div>
+                     BONNIE CONE LEADERSHIP ACADEMY K-6
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_f8e63b7258ef7379294d20525710c1ce.setIcon(icon_aad4443ca3b4ff984dd1844732f151d8);
+            
+    
+            var marker_2b3c72a414b01721e8498788040936dd = L.marker(
+                [35.3455693, -80.7225016],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_78ab5a05e983fcada44f00030a454b68 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_9282a680ca4ac9fed3ebeb18690b564f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_08f1c64ccf1fe9e601ae6fe0fb636391 = $(`<div id="html_08f1c64ccf1fe9e601ae6fe0fb636391" style="width: 100.0%; height: 100.0%;">     <b>BRADFORD PREPARATORY SCHOOL</b><br>     Adviser: Dave Henderson<br>     Yearbook Time: 8:30-9:40     </div>`)[0];
+                popup_9282a680ca4ac9fed3ebeb18690b564f.setContent(html_08f1c64ccf1fe9e601ae6fe0fb636391);
+            
+        
+
+        marker_2b3c72a414b01721e8498788040936dd.bindPopup(popup_9282a680ca4ac9fed3ebeb18690b564f)
+        ;
+
+        
+    
+    
+            marker_2b3c72a414b01721e8498788040936dd.bindTooltip(
+                `<div>
+                     BRADFORD PREPARATORY SCHOOL
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_2b3c72a414b01721e8498788040936dd.setIcon(icon_78ab5a05e983fcada44f00030a454b68);
+            
+    
+            var marker_b26353d40e7895c5048702189a4d949d = L.marker(
+                [35.7540095, -81.1195456],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_3026ff0352037f2ea668d439f783d5bd = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_33ca8146879b177e91a925c9ea692389 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c6d4433d9515d580a49521f4c3c2ed0b = $(`<div id="html_c6d4433d9515d580a49521f4c3c2ed0b" style="width: 100.0%; height: 100.0%;">     <b>BUNKER HILL HIGH SCHOOL</b><br>     Adviser: Aubrey Doane<br>     Yearbook Time: 11:10-1:00, 10:25-11:05 MWF     </div>`)[0];
+                popup_33ca8146879b177e91a925c9ea692389.setContent(html_c6d4433d9515d580a49521f4c3c2ed0b);
+            
+        
+
+        marker_b26353d40e7895c5048702189a4d949d.bindPopup(popup_33ca8146879b177e91a925c9ea692389)
+        ;
+
+        
+    
+    
+            marker_b26353d40e7895c5048702189a4d949d.bindTooltip(
+                `<div>
+                     BUNKER HILL HIGH SCHOOL
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_b26353d40e7895c5048702189a4d949d.setIcon(icon_3026ff0352037f2ea668d439f783d5bd);
+            
+    
+            var marker_8aded81780689c7bddcd1f5070cc0b09 = L.marker(
+                [35.4393277, -80.60041369999999],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_29fe70b4c30a02ab5b9959695b80e3d9 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4755917acf1cfcbaac9fa8bfa546f28b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_dba5109367cc124900b72522bac37528 = $(`<div id="html_dba5109367cc124900b72522bac37528" style="width: 100.0%; height: 100.0%;">     <b>CABARRUS HEALTH SCIENCES INSTITUTE</b><br>     Adviser: Ashley Short<br>     Yearbook Time: 2:00-2:30 Tuesday and Wednesday     </div>`)[0];
+                popup_4755917acf1cfcbaac9fa8bfa546f28b.setContent(html_dba5109367cc124900b72522bac37528);
+            
+        
+
+        marker_8aded81780689c7bddcd1f5070cc0b09.bindPopup(popup_4755917acf1cfcbaac9fa8bfa546f28b)
+        ;
+
+        
+    
+    
+            marker_8aded81780689c7bddcd1f5070cc0b09.bindTooltip(
+                `<div>
+                     CABARRUS HEALTH SCIENCES INSTITUTE
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_8aded81780689c7bddcd1f5070cc0b09.setIcon(icon_29fe70b4c30a02ab5b9959695b80e3d9);
+            
+    
+            var marker_390a40bb37c37966d91706d4bf920ee8 = L.marker(
+                [35.4376074, -80.6596093],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_83071197dd1b1a344abd32182fb03f1c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_6cb0d9df341131615563c270cff82545 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3ef1b80aa12b40d2c866148a5182c7c2 = $(`<div id="html_3ef1b80aa12b40d2c866148a5182c7c2" style="width: 100.0%; height: 100.0%;">     <b>CABARRUS KANNAPOLIS EARLY COLLEGE</b><br>     Adviser: Lee Ann Mohr<br>     Yearbook Time: 2:30-4:00 Friday     </div>`)[0];
+                popup_6cb0d9df341131615563c270cff82545.setContent(html_3ef1b80aa12b40d2c866148a5182c7c2);
+            
+        
+
+        marker_390a40bb37c37966d91706d4bf920ee8.bindPopup(popup_6cb0d9df341131615563c270cff82545)
+        ;
+
+        
+    
+    
+            marker_390a40bb37c37966d91706d4bf920ee8.bindTooltip(
+                `<div>
+                     CABARRUS KANNAPOLIS EARLY COLLEGE
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_390a40bb37c37966d91706d4bf920ee8.setIcon(icon_83071197dd1b1a344abd32182fb03f1c);
+            
+    
+            var marker_47ff9d7264bd11c28922a3bebc8e0937 = L.marker(
+                [35.4051873, -80.6717346],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_7c15abc55cb1f705712420fcecbc4fcf = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5b6cc1690f1b38c583f49d96de7a76a8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a2dd71a9963ff355af305d46f2287bb8 = $(`<div id="html_a2dd71a9963ff355af305d46f2287bb8" style="width: 100.0%; height: 100.0%;">     <b>CANNON SCHOOL</b><br>     Adviser: Michelle Zelaya<br>     Yearbook Time: rotating each week     </div>`)[0];
+                popup_5b6cc1690f1b38c583f49d96de7a76a8.setContent(html_a2dd71a9963ff355af305d46f2287bb8);
+            
+        
+
+        marker_47ff9d7264bd11c28922a3bebc8e0937.bindPopup(popup_5b6cc1690f1b38c583f49d96de7a76a8)
+        ;
+
+        
+    
+    
+            marker_47ff9d7264bd11c28922a3bebc8e0937.bindTooltip(
+                `<div>
+                     CANNON SCHOOL
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_47ff9d7264bd11c28922a3bebc8e0937.setIcon(icon_7c15abc55cb1f705712420fcecbc4fcf);
+            
+    
+            var marker_9c6ca06be41075d8e96bf397f03962ad = L.marker(
+                [35.4093139, -80.7365174],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_c428c308384c194ac517e9f2fa965b12 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_9be35c51d0d50f9dedff1008fb07c414 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_08d4dc9b8345e224e585fa9d10cd9b5e = $(`<div id="html_08d4dc9b8345e224e585fa9d10cd9b5e" style="width: 100.0%; height: 100.0%;">     <b>CAROLINA INTERNATIONAL SCHOOL</b><br>     Adviser: Christiana Clarke<br>     Yearbook Time: 11:58-1:28     </div>`)[0];
+                popup_9be35c51d0d50f9dedff1008fb07c414.setContent(html_08d4dc9b8345e224e585fa9d10cd9b5e);
+            
+        
+
+        marker_9c6ca06be41075d8e96bf397f03962ad.bindPopup(popup_9be35c51d0d50f9dedff1008fb07c414)
+        ;
+
+        
+    
+    
+            marker_9c6ca06be41075d8e96bf397f03962ad.bindTooltip(
+                `<div>
+                     CAROLINA INTERNATIONAL SCHOOL
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_9c6ca06be41075d8e96bf397f03962ad.setIcon(icon_c428c308384c194ac517e9f2fa965b12);
+            
+    
+            var marker_d85bd3e8e455ddb763584744823f26ff = L.marker(
+                [35.3073472, -80.58758619999999],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_32542c5f5ba669da84e2cf689e9e480e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_89ca5e9d97a35277daf51d905b353e8a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_295fc130be0437fa5d61f12be6c70262 = $(`<div id="html_295fc130be0437fa5d61f12be6c70262" style="width: 100.0%; height: 100.0%;">     <b>CC GRIFFIN MIDDLE SCHOOL</b><br>     Adviser: LaKeesha Mitchell<br>     Yearbook Time: 7:30-8:30 Friday     </div>`)[0];
+                popup_89ca5e9d97a35277daf51d905b353e8a.setContent(html_295fc130be0437fa5d61f12be6c70262);
+            
+        
+
+        marker_d85bd3e8e455ddb763584744823f26ff.bindPopup(popup_89ca5e9d97a35277daf51d905b353e8a)
+        ;
+
+        
+    
+    
+            marker_d85bd3e8e455ddb763584744823f26ff.bindTooltip(
+                `<div>
+                     CC GRIFFIN MIDDLE SCHOOL
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_d85bd3e8e455ddb763584744823f26ff.setIcon(icon_32542c5f5ba669da84e2cf689e9e480e);
+            
+    
+            var marker_788d85605d4c5fddf0300daaf8e95ddf = L.marker(
+                [35.7829811, -80.8934641],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_ff86b7d1cd5d253134cfe9f403f14e1f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_043ce2ca2861f9396f3584bdc7444023 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5cfee5da469204310bacc4b1ef257ddb = $(`<div id="html_5cfee5da469204310bacc4b1ef257ddb" style="width: 100.0%; height: 100.0%;">     <b>CCTL EARLY COLLEGE HIGH SCHOOL</b><br>     Adviser: David Womick<br>     Yearbook Time: N/A     </div>`)[0];
+                popup_043ce2ca2861f9396f3584bdc7444023.setContent(html_5cfee5da469204310bacc4b1ef257ddb);
+            
+        
+
+        marker_788d85605d4c5fddf0300daaf8e95ddf.bindPopup(popup_043ce2ca2861f9396f3584bdc7444023)
+        ;
+
+        
+    
+    
+            marker_788d85605d4c5fddf0300daaf8e95ddf.bindTooltip(
+                `<div>
+                     CCTL EARLY COLLEGE HIGH SCHOOL
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_788d85605d4c5fddf0300daaf8e95ddf.setIcon(icon_ff86b7d1cd5d253134cfe9f403f14e1f);
+            
+    
+            var marker_5bd22d757e81d7477b7944042136502e = L.marker(
+                [35.3626374, -80.5838323],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_5601cb2f4977f5fa1c34726d2b3e1071 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_bd443669299fd4702b75dae16a72e876 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_fb985408d442e81c66b5d297529c0249 = $(`<div id="html_fb985408d442e81c66b5d297529c0249" style="width: 100.0%; height: 100.0%;">     <b>CENTRAL CABARRUS HIGH SCHOOL</b><br>     Adviser: Chynna Oaks<br>     Yearbook Time: 7:15-8:40     </div>`)[0];
+                popup_bd443669299fd4702b75dae16a72e876.setContent(html_fb985408d442e81c66b5d297529c0249);
+            
+        
+
+        marker_5bd22d757e81d7477b7944042136502e.bindPopup(popup_bd443669299fd4702b75dae16a72e876)
+        ;
+
+        
+    
+    
+            marker_5bd22d757e81d7477b7944042136502e.bindTooltip(
+                `<div>
+                     CENTRAL CABARRUS HIGH SCHOOL
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_5bd22d757e81d7477b7944042136502e.setIcon(icon_5601cb2f4977f5fa1c34726d2b3e1071);
+            
+    
+            var marker_e13d97614a71cde607f6809691eb40c3 = L.marker(
+                [35.4443068, -80.7603287],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_83753acecb30431b3741b9bdff7e45c2 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_7bd2fbcc036605339edea35d517ec5bb = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_86cc474168f58148c89cace641965be4 = $(`<div id="html_86cc474168f58148c89cace641965be4" style="width: 100.0%; height: 100.0%;">     <b>CHRIST THE KING CATHOLIC HS</b><br>     Adviser: Sarah Free<br>     Yearbook Time: 11:45-1:20     </div>`)[0];
+                popup_7bd2fbcc036605339edea35d517ec5bb.setContent(html_86cc474168f58148c89cace641965be4);
+            
+        
+
+        marker_e13d97614a71cde607f6809691eb40c3.bindPopup(popup_7bd2fbcc036605339edea35d517ec5bb)
+        ;
+
+        
+    
+    
+            marker_e13d97614a71cde607f6809691eb40c3.bindTooltip(
+                `<div>
+                     CHRIST THE KING CATHOLIC HS
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_e13d97614a71cde607f6809691eb40c3.setIcon(icon_83753acecb30431b3741b9bdff7e45c2);
+            
+    
+            var marker_2158200e29aae4e4002f784e7bd6c0a1 = L.marker(
+                [35.5257213, -81.21723879999999],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_786812252fa6892b7d8e6a7ead2add73 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_20f45e6a54abb18b40172ffd395a909e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_42214bf712711d4549ff2391868857f9 = $(`<div id="html_42214bf712711d4549ff2391868857f9" style="width: 100.0%; height: 100.0%;">     <b>COMBINE ACADEMY</b><br>     Adviser: Lexi Arias<br>     Yearbook Time: N/A     </div>`)[0];
+                popup_20f45e6a54abb18b40172ffd395a909e.setContent(html_42214bf712711d4549ff2391868857f9);
+            
+        
+
+        marker_2158200e29aae4e4002f784e7bd6c0a1.bindPopup(popup_20f45e6a54abb18b40172ffd395a909e)
+        ;
+
+        
+    
+    
+            marker_2158200e29aae4e4002f784e7bd6c0a1.bindTooltip(
+                `<div>
+                     COMBINE ACADEMY
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_2158200e29aae4e4002f784e7bd6c0a1.setIcon(icon_786812252fa6892b7d8e6a7ead2add73);
+            
+    
+            var marker_bace78c24cc6ee3298cd01994a6ce775 = L.marker(
+                [35.50786799999999, -80.85364220000001],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_d1324d99e48c8e551113ddc6ab869fd4 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_64d2f48d8c7f512a0380910834141d72 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6c450a29bc2f8ff3b6061a1df43af5ac = $(`<div id="html_6c450a29bc2f8ff3b6061a1df43af5ac" style="width: 100.0%; height: 100.0%;">     <b>COMMUNITY SCHOOL OF DAVIDSON</b><br>     Adviser: Jen Chaffman<br>     Yearbook Time: 9:50-11:27 Monday and Wednesday     </div>`)[0];
+                popup_64d2f48d8c7f512a0380910834141d72.setContent(html_6c450a29bc2f8ff3b6061a1df43af5ac);
+            
+        
+
+        marker_bace78c24cc6ee3298cd01994a6ce775.bindPopup(popup_64d2f48d8c7f512a0380910834141d72)
+        ;
+
+        
+    
+    
+            marker_bace78c24cc6ee3298cd01994a6ce775.bindTooltip(
+                `<div>
+                     COMMUNITY SCHOOL OF DAVIDSON
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_bace78c24cc6ee3298cd01994a6ce775.setIcon(icon_d1324d99e48c8e551113ddc6ab869fd4);
+            
+    
+            var marker_6ac677776cc1e075fef6137f704a700a = L.marker(
+                [35.3993761, -80.60718849999999],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_272c1d688cb495bc63b28429f5773989 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_43caed94f8fd8e889b731cb7d2ea266d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3055a941384b5130ef365012892198ed = $(`<div id="html_3055a941384b5130ef365012892198ed" style="width: 100.0%; height: 100.0%;">     <b>CONCORD ACADEMY ELEMENTARY AND MIDDLE SCHOOL</b><br>     Adviser: Cindy Corl<br>     Yearbook Time: N/A     </div>`)[0];
+                popup_43caed94f8fd8e889b731cb7d2ea266d.setContent(html_3055a941384b5130ef365012892198ed);
+            
+        
+
+        marker_6ac677776cc1e075fef6137f704a700a.bindPopup(popup_43caed94f8fd8e889b731cb7d2ea266d)
+        ;
+
+        
+    
+    
+            marker_6ac677776cc1e075fef6137f704a700a.bindTooltip(
+                `<div>
+                     CONCORD ACADEMY ELEMENTARY AND MIDDLE SCHOOL
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_6ac677776cc1e075fef6137f704a700a.setIcon(icon_272c1d688cb495bc63b28429f5773989);
+            
+    
+            var marker_8633f56a25cdc9937b42ab685b26fd39 = L.marker(
+                [35.3993761, -80.60718849999999],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_48e90682789b06919414b306bd34d985 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_30b8cbd794197ba138d50d8bfe0c4638 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_943338b88a7c75c26c992076807e4637 = $(`<div id="html_943338b88a7c75c26c992076807e4637" style="width: 100.0%; height: 100.0%;">     <b>CONCORD ACADEMY HIGH SCHOOL</b><br>     Adviser: Cindy Corl<br>     Yearbook Time: 8:00-9:30     </div>`)[0];
+                popup_30b8cbd794197ba138d50d8bfe0c4638.setContent(html_943338b88a7c75c26c992076807e4637);
+            
+        
+
+        marker_8633f56a25cdc9937b42ab685b26fd39.bindPopup(popup_30b8cbd794197ba138d50d8bfe0c4638)
+        ;
+
+        
+    
+    
+            marker_8633f56a25cdc9937b42ab685b26fd39.bindTooltip(
+                `<div>
+                     CONCORD ACADEMY HIGH SCHOOL
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_8633f56a25cdc9937b42ab685b26fd39.setIcon(icon_48e90682789b06919414b306bd34d985);
+            
+    
+            var marker_53a1bd3125ad9a3bf6db0b9ff91da4b3 = L.marker(
+                [35.4332992, -80.582033],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_d0c26ce46544a56ee877cf3718b9cc34 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d7248b9686510e7ae4c6080c43c9ce76 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ddc1d589de55a46722f7c23e7ce25923 = $(`<div id="html_ddc1d589de55a46722f7c23e7ce25923" style="width: 100.0%; height: 100.0%;">     <b>CONCORD HIGH SCHOOL</b><br>     Adviser: Emily Armstrong<br>     Yearbook Time: 7:15-8:50 and 12:40-2:15     </div>`)[0];
+                popup_d7248b9686510e7ae4c6080c43c9ce76.setContent(html_ddc1d589de55a46722f7c23e7ce25923);
+            
+        
+
+        marker_53a1bd3125ad9a3bf6db0b9ff91da4b3.bindPopup(popup_d7248b9686510e7ae4c6080c43c9ce76)
+        ;
+
+        
+    
+    
+            marker_53a1bd3125ad9a3bf6db0b9ff91da4b3.bindTooltip(
+                `<div>
+                     CONCORD HIGH SCHOOL
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_53a1bd3125ad9a3bf6db0b9ff91da4b3.setIcon(icon_d0c26ce46544a56ee877cf3718b9cc34);
+            
+    
+            var marker_cb6b0ef499fb9d437ce3cc1308f33cfd = L.marker(
+                [35.3631894, -80.7760867],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_c93c162109bc178138c057d1852e4248 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_9151297a1e130a0b1aab75434f608750 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a106bfed0e29c3582ba80e8187e0d6d4 = $(`<div id="html_a106bfed0e29c3582ba80e8187e0d6d4" style="width: 100.0%; height: 100.0%;">     <b>CORVIAN COMMUNITY ELEMENTARY SCHOOL</b><br>     Adviser: Anna Hall<br>     Yearbook Time: 2:30-3:15     </div>`)[0];
+                popup_9151297a1e130a0b1aab75434f608750.setContent(html_a106bfed0e29c3582ba80e8187e0d6d4);
+            
+        
+
+        marker_cb6b0ef499fb9d437ce3cc1308f33cfd.bindPopup(popup_9151297a1e130a0b1aab75434f608750)
+        ;
+
+        
+    
+    
+            marker_cb6b0ef499fb9d437ce3cc1308f33cfd.bindTooltip(
+                `<div>
+                     CORVIAN COMMUNITY ELEMENTARY SCHOOL
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_cb6b0ef499fb9d437ce3cc1308f33cfd.setIcon(icon_c93c162109bc178138c057d1852e4248);
+            
+    
+            var marker_f4b21f7e4c3fe56f888812b4279f3606 = L.marker(
+                [35.36397420000001, -80.7735077],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_7f285a283f88ba1288c2a551a51677c2 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_8adf36cd6ff3d72d33b6a67dc15f4fb4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6203f219104144e47af8e9b1d8d6e011 = $(`<div id="html_6203f219104144e47af8e9b1d8d6e011" style="width: 100.0%; height: 100.0%;">     <b>CORVIAN COMMUNITY HIGH SCHOOL</b><br>     Adviser: Anna Kotlinksi<br>     Yearbook Time: 7:15-8:15     </div>`)[0];
+                popup_8adf36cd6ff3d72d33b6a67dc15f4fb4.setContent(html_6203f219104144e47af8e9b1d8d6e011);
+            
+        
+
+        marker_f4b21f7e4c3fe56f888812b4279f3606.bindPopup(popup_8adf36cd6ff3d72d33b6a67dc15f4fb4)
+        ;
+
+        
+    
+    
+            marker_f4b21f7e4c3fe56f888812b4279f3606.bindTooltip(
+                `<div>
+                     CORVIAN COMMUNITY HIGH SCHOOL
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_f4b21f7e4c3fe56f888812b4279f3606.setIcon(icon_7f285a283f88ba1288c2a551a51677c2);
+            
+    
+            var marker_afc480963f41788aadb035743e4642e5 = L.marker(
+                [35.3642297, -80.7750741],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_92446de88d6bf62b56065cc7c4e9e419 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_9ef79153b8e91a0cb634eb9f4140be18 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_abf3658d484ae3361a708447b6ae3716 = $(`<div id="html_abf3658d484ae3361a708447b6ae3716" style="width: 100.0%; height: 100.0%;">     <b>CORVIAN COMMUNITY MIDDLE SCHOOL</b><br>     Adviser: Emily Fite<br>     Yearbook Time: N/A     </div>`)[0];
+                popup_9ef79153b8e91a0cb634eb9f4140be18.setContent(html_abf3658d484ae3361a708447b6ae3716);
+            
+        
+
+        marker_afc480963f41788aadb035743e4642e5.bindPopup(popup_9ef79153b8e91a0cb634eb9f4140be18)
+        ;
+
+        
+    
+    
+            marker_afc480963f41788aadb035743e4642e5.bindTooltip(
+                `<div>
+                     CORVIAN COMMUNITY MIDDLE SCHOOL
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_afc480963f41788aadb035743e4642e5.setIcon(icon_92446de88d6bf62b56065cc7c4e9e419);
+            
+    
+            var marker_2dc1e2c27d579e299b2b246a88c5c119 = L.marker(
+                [35.3957146, -80.72767830000001],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_f2d91d766cb0696b6d458485d0f06985 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_877f41a4a800944774e7ab3f8b8f84b3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_30b8072932e74ea2a96aeaedf8caae57 = $(`<div id="html_30b8072932e74ea2a96aeaedf8caae57" style="width: 100.0%; height: 100.0%;">     <b>COX MILL HIGH SCHOOL</b><br>     Adviser: Lynn Marotta<br>     Yearbook Time: 8:54-10:28     </div>`)[0];
+                popup_877f41a4a800944774e7ab3f8b8f84b3.setContent(html_30b8072932e74ea2a96aeaedf8caae57);
+            
+        
+
+        marker_2dc1e2c27d579e299b2b246a88c5c119.bindPopup(popup_877f41a4a800944774e7ab3f8b8f84b3)
+        ;
+
+        
+    
+    
+            marker_2dc1e2c27d579e299b2b246a88c5c119.bindTooltip(
+                `<div>
+                     COX MILL HIGH SCHOOL
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_2dc1e2c27d579e299b2b246a88c5c119.setIcon(icon_f2d91d766cb0696b6d458485d0f06985);
+            
+    
+            var marker_6ca365f0916a59ed9be670c3f9561e2f = L.marker(
+                [35.7929223, -80.89073169999999],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_a09eff7f17efb9c18bbb603aa56d955c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f131248823a9453aa5aa66180134382e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3d00e5e652264559cae83cba72ee1129 = $(`<div id="html_3d00e5e652264559cae83cba72ee1129" style="width: 100.0%; height: 100.0%;">     <b>CROSSROADS ARTS & SCIENCE EARLY COLLEGE</b><br>     Adviser: Alicia Slaughter<br>     Yearbook Time: 11:30-12:00 alternating Fridays     </div>`)[0];
+                popup_f131248823a9453aa5aa66180134382e.setContent(html_3d00e5e652264559cae83cba72ee1129);
+            
+        
+
+        marker_6ca365f0916a59ed9be670c3f9561e2f.bindPopup(popup_f131248823a9453aa5aa66180134382e)
+        ;
+
+        
+    
+    
+            marker_6ca365f0916a59ed9be670c3f9561e2f.bindTooltip(
+                `<div>
+                     CROSSROADS ARTS & SCIENCE EARLY COLLEGE
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_6ca365f0916a59ed9be670c3f9561e2f.setIcon(icon_a09eff7f17efb9c18bbb603aa56d955c);
+            
+    
+            var marker_f1254cf113c0b1752c014575f8fb58bf = L.marker(
+                [34.975845, -80.739041],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_b07a8a1faad8dd5d50a250ff70db15c8 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_7da98e86a27a1b4c37f8fbb7668d01df = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a0349dd55e3f24e8b91c902923b10093 = $(`<div id="html_a0349dd55e3f24e8b91c902923b10093" style="width: 100.0%; height: 100.0%;">     <b>CUTHBERTSON HIGH SCHOOL</b><br>     Adviser: Caroline LeFever<br>     Yearbook Time: 11:25-1:30     </div>`)[0];
+                popup_7da98e86a27a1b4c37f8fbb7668d01df.setContent(html_a0349dd55e3f24e8b91c902923b10093);
+            
+        
+
+        marker_f1254cf113c0b1752c014575f8fb58bf.bindPopup(popup_7da98e86a27a1b4c37f8fbb7668d01df)
+        ;
+
+        
+    
+    
+            marker_f1254cf113c0b1752c014575f8fb58bf.bindTooltip(
+                `<div>
+                     CUTHBERTSON HIGH SCHOOL
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_f1254cf113c0b1752c014575f8fb58bf.setIcon(icon_b07a8a1faad8dd5d50a250ff70db15c8);
+            
+    
+            var marker_029c125070c753c89511f6a92e9a75e4 = L.marker(
+                [34.9738796, -80.7410161],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_8a6b451e0a8f32fa30b562f1921be53a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_be40bf4d3f7cd939f57d67bce3dc6e63 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0668a4b8426daa938a944595ff4f472e = $(`<div id="html_0668a4b8426daa938a944595ff4f472e" style="width: 100.0%; height: 100.0%;">     <b>CUTHBERTSON MIDDLE SCHOOL</b><br>     Adviser: Becca Jacobson<br>     Yearbook Time: 11:30-12 and 1:00-1:30 Wednesday     </div>`)[0];
+                popup_be40bf4d3f7cd939f57d67bce3dc6e63.setContent(html_0668a4b8426daa938a944595ff4f472e);
+            
+        
+
+        marker_029c125070c753c89511f6a92e9a75e4.bindPopup(popup_be40bf4d3f7cd939f57d67bce3dc6e63)
+        ;
+
+        
+    
+    
+            marker_029c125070c753c89511f6a92e9a75e4.bindTooltip(
+                `<div>
+                     CUTHBERTSON MIDDLE SCHOOL
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_029c125070c753c89511f6a92e9a75e4.setIcon(icon_8a6b451e0a8f32fa30b562f1921be53a);
+            
+    
+            var marker_f5534a55fde2e182ccb4c45f57c99cd5 = L.marker(
+                [35.5047437, -80.83724079999999],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_7607d91b7aab2aa04fa482e52deec3ee = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4283ff7f90f27bce7bdba54fc4d12dca = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4a27049b9e18c24f899b28a26d0b5d28 = $(`<div id="html_4a27049b9e18c24f899b28a26d0b5d28" style="width: 100.0%; height: 100.0%;">     <b>DAVIDSON COLLEGE</b><br>     Adviser: Lanie DeMarcay<br>     Yearbook Time: N/A     </div>`)[0];
+                popup_4283ff7f90f27bce7bdba54fc4d12dca.setContent(html_4a27049b9e18c24f899b28a26d0b5d28);
+            
+        
+
+        marker_f5534a55fde2e182ccb4c45f57c99cd5.bindPopup(popup_4283ff7f90f27bce7bdba54fc4d12dca)
+        ;
+
+        
+    
+    
+            marker_f5534a55fde2e182ccb4c45f57c99cd5.bindTooltip(
+                `<div>
+                     DAVIDSON COLLEGE
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_f5534a55fde2e182ccb4c45f57c99cd5.setIcon(icon_7607d91b7aab2aa04fa482e52deec3ee);
+            
+    
+            var marker_4fd9b590f5f9bc37e7058a18cb61fd9c = L.marker(
+                [35.5025495, -80.86017869999999],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_298f16d19287a202f98696134280e68c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d14d4cc853e6703fb4fabeb8661c6c78 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d4039d6bb23f463d7491c9114c945faa = $(`<div id="html_d4039d6bb23f463d7491c9114c945faa" style="width: 100.0%; height: 100.0%;">     <b>DAVIDSON DAY SCHOOL</b><br>     Adviser: Tiffani Thomas<br>     Yearbook Time: N/A     </div>`)[0];
+                popup_d14d4cc853e6703fb4fabeb8661c6c78.setContent(html_d4039d6bb23f463d7491c9114c945faa);
+            
+        
+
+        marker_4fd9b590f5f9bc37e7058a18cb61fd9c.bindPopup(popup_d14d4cc853e6703fb4fabeb8661c6c78)
+        ;
+
+        
+    
+    
+            marker_4fd9b590f5f9bc37e7058a18cb61fd9c.bindTooltip(
+                `<div>
+                     DAVIDSON DAY SCHOOL
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_4fd9b590f5f9bc37e7058a18cb61fd9c.setIcon(icon_298f16d19287a202f98696134280e68c);
+            
+    
+            var marker_e635feeb6352adaf748a86384d31278e = L.marker(
+                [35.4763963, -81.0940911],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_bca80db6489ca9a48d32c63a61dbeb1b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3bc13ef680b9064d25815663878638c5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9c9063889b5458002b1160f4f781a14d = $(`<div id="html_9c9063889b5458002b1160f4f781a14d" style="width: 100.0%; height: 100.0%;">     <b>EAST LINCOLN MIDDLE SCHOOL</b><br>     Adviser: Lori Fisher<br>     Yearbook Time: N/A     </div>`)[0];
+                popup_3bc13ef680b9064d25815663878638c5.setContent(html_9c9063889b5458002b1160f4f781a14d);
+            
+        
+
+        marker_e635feeb6352adaf748a86384d31278e.bindPopup(popup_3bc13ef680b9064d25815663878638c5)
+        ;
+
+        
+    
+    
+            marker_e635feeb6352adaf748a86384d31278e.bindTooltip(
+                `<div>
+                     EAST LINCOLN MIDDLE SCHOOL
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_e635feeb6352adaf748a86384d31278e.setIcon(icon_bca80db6489ca9a48d32c63a61dbeb1b);
+            
+    
+            var marker_b2ea8b5bb3619a29a60930df6734a194 = L.marker(
+                [35.6005703, -80.7736883],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_1dc6856d98f5480570d10f987a5b9bc1 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_202e5de23d84b4d5bf24014ed22f2bed = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ceadf600f6c08eb3a00e68c858016e5f = $(`<div id="html_ceadf600f6c08eb3a00e68c858016e5f" style="width: 100.0%; height: 100.0%;">     <b>EAST MOORESVILLE INTERMEDIATE SCHOOL</b><br>     Adviser: Mesha Lasky<br>     Yearbook Time: N/A     </div>`)[0];
+                popup_202e5de23d84b4d5bf24014ed22f2bed.setContent(html_ceadf600f6c08eb3a00e68c858016e5f);
+            
+        
+
+        marker_b2ea8b5bb3619a29a60930df6734a194.bindPopup(popup_202e5de23d84b4d5bf24014ed22f2bed)
+        ;
+
+        
+    
+    
+            marker_b2ea8b5bb3619a29a60930df6734a194.bindTooltip(
+                `<div>
+                     EAST MOORESVILLE INTERMEDIATE SCHOOL
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_b2ea8b5bb3619a29a60930df6734a194.setIcon(icon_1dc6856d98f5480570d10f987a5b9bc1);
+            
+    
+            var marker_0d37667f99558ac05baa7bd030455ddf = L.marker(
+                [35.7040486, -81.33100259999999],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_1d853cdab2a2b7feee5ec46ad3aa7837 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_eee827e4c2c68abf66d6d91aadb19d31 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_132c7d8ad46af960c07ae56f64307567 = $(`<div id="html_132c7d8ad46af960c07ae56f64307567" style="width: 100.0%; height: 100.0%;">     <b>GRANDVIEW MIDDLE SCHOOL</b><br>     Adviser: Vanessa Lail<br>     Yearbook Time: N/A     </div>`)[0];
+                popup_eee827e4c2c68abf66d6d91aadb19d31.setContent(html_132c7d8ad46af960c07ae56f64307567);
+            
+        
+
+        marker_0d37667f99558ac05baa7bd030455ddf.bindPopup(popup_eee827e4c2c68abf66d6d91aadb19d31)
+        ;
+
+        
+    
+    
+            marker_0d37667f99558ac05baa7bd030455ddf.bindTooltip(
+                `<div>
+                     GRANDVIEW MIDDLE SCHOOL
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_0d37667f99558ac05baa7bd030455ddf.setIcon(icon_1d853cdab2a2b7feee5ec46ad3aa7837);
+            
+    
+            var marker_8dbcf71b30b6176118926d643a822391 = L.marker(
+                [35.9616427, -80.77457480000001],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_b7095eeafb151cc0a0b98fa0b5b83216 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1476470eae0fd6b5d0adef78bd5f36a8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ec3ff65ffd48482d7bad1c0c2caa3dcf = $(`<div id="html_ec3ff65ffd48482d7bad1c0c2caa3dcf" style="width: 100.0%; height: 100.0%;">     <b>HARMONY ELEMENTARY SCHOOL</b><br>     Adviser: Taylor Ladd<br>     Yearbook Time: N/A     </div>`)[0];
+                popup_1476470eae0fd6b5d0adef78bd5f36a8.setContent(html_ec3ff65ffd48482d7bad1c0c2caa3dcf);
+            
+        
+
+        marker_8dbcf71b30b6176118926d643a822391.bindPopup(popup_1476470eae0fd6b5d0adef78bd5f36a8)
+        ;
+
+        
+    
+    
+            marker_8dbcf71b30b6176118926d643a822391.bindTooltip(
+                `<div>
+                     HARMONY ELEMENTARY SCHOOL
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_8dbcf71b30b6176118926d643a822391.setIcon(icon_b7095eeafb151cc0a0b98fa0b5b83216);
+            
+    
+            var marker_3fc91a759e3803ed69fa853fc8cc77c0 = L.marker(
+                [35.3913332, -80.64904530000001],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_6465ea95be35fb39f3f5abd83b50d34f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_6c5b7bba7e55e0b80cb5ffbe675b24a7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a8dd109f58093b8c245c4746e2894a02 = $(`<div id="html_a8dd109f58093b8c245c4746e2894a02" style="width: 100.0%; height: 100.0%;">     <b>HAROLD E WINKLER MIDDLE SCHOOL</b><br>     Adviser: Danielle Pannell<br>     Yearbook Time: Once a month on club days     </div>`)[0];
+                popup_6c5b7bba7e55e0b80cb5ffbe675b24a7.setContent(html_a8dd109f58093b8c245c4746e2894a02);
+            
+        
+
+        marker_3fc91a759e3803ed69fa853fc8cc77c0.bindPopup(popup_6c5b7bba7e55e0b80cb5ffbe675b24a7)
+        ;
+
+        
+    
+    
+            marker_3fc91a759e3803ed69fa853fc8cc77c0.bindTooltip(
+                `<div>
+                     HAROLD E WINKLER MIDDLE SCHOOL
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_3fc91a759e3803ed69fa853fc8cc77c0.setIcon(icon_6465ea95be35fb39f3f5abd83b50d34f);
+            
+    
+            var marker_3a612183cc3422c68995a2d7ffcd7562 = L.marker(
+                [35.4300643, -80.7415177],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_2d4ec6c601e6ff5d44d96062357e0efc = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c08870d13e171b7cf815a2b1b633ccdf = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5e5af776dc3d4c07aaac163b3012e63c = $(`<div id="html_5e5af776dc3d4c07aaac163b3012e63c" style="width: 100.0%; height: 100.0%;">     <b>HARRIS ROAD MIDDLE SCHOOL</b><br>     Adviser: Susie Dudash<br>     Yearbook Time: 2:30-4:00     </div>`)[0];
+                popup_c08870d13e171b7cf815a2b1b633ccdf.setContent(html_5e5af776dc3d4c07aaac163b3012e63c);
+            
+        
+
+        marker_3a612183cc3422c68995a2d7ffcd7562.bindPopup(popup_c08870d13e171b7cf815a2b1b633ccdf)
+        ;
+
+        
+    
+    
+            marker_3a612183cc3422c68995a2d7ffcd7562.bindTooltip(
+                `<div>
+                     HARRIS ROAD MIDDLE SCHOOL
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_3a612183cc3422c68995a2d7ffcd7562.setIcon(icon_2d4ec6c601e6ff5d44d96062357e0efc);
+            
+    
+            var marker_52fb3f148d5071e00e741bc4ddab0c83 = L.marker(
+                [35.9255691, -81.4944854],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_b401f92281002016b9d22bf54c3bb773 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_388cc83a5f6dc15ba9dc7bb6a4fd507c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d49e63c4e71edd45261b67ed1b8940ff = $(`<div id="html_d49e63c4e71edd45261b67ed1b8940ff" style="width: 100.0%; height: 100.0%;">     <b>HIBRITEN HIGH SCHOOL</b><br>     Adviser: Pat Hall<br>     Yearbook Time: N/A     </div>`)[0];
+                popup_388cc83a5f6dc15ba9dc7bb6a4fd507c.setContent(html_d49e63c4e71edd45261b67ed1b8940ff);
+            
+        
+
+        marker_52fb3f148d5071e00e741bc4ddab0c83.bindPopup(popup_388cc83a5f6dc15ba9dc7bb6a4fd507c)
+        ;
+
+        
+    
+    
+            marker_52fb3f148d5071e00e741bc4ddab0c83.bindTooltip(
+                `<div>
+                     HIBRITEN HIGH SCHOOL
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_52fb3f148d5071e00e741bc4ddab0c83.setIcon(icon_b401f92281002016b9d22bf54c3bb773);
+            
+    
+            var marker_e3b41ea792706ab8030b4923fb57f216 = L.marker(
+                [35.7803041, -81.33993919999999],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_fb142402035522e0409e58e42d9bfaef = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_67ab40775b4d07558305d7ecc3bba9a6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d004a86bf40c6e8b870fb938b26ea5e3 = $(`<div id="html_d004a86bf40c6e8b870fb938b26ea5e3" style="width: 100.0%; height: 100.0%;">     <b>HICKORY CHRISTIAN ACADEMY</b><br>     Adviser: Ashley Sain<br>     Yearbook Time: 11:10-12:20 everyday but Wednesday     </div>`)[0];
+                popup_67ab40775b4d07558305d7ecc3bba9a6.setContent(html_d004a86bf40c6e8b870fb938b26ea5e3);
+            
+        
+
+        marker_e3b41ea792706ab8030b4923fb57f216.bindPopup(popup_67ab40775b4d07558305d7ecc3bba9a6)
+        ;
+
+        
+    
+    
+            marker_e3b41ea792706ab8030b4923fb57f216.bindTooltip(
+                `<div>
+                     HICKORY CHRISTIAN ACADEMY
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_e3b41ea792706ab8030b4923fb57f216.setIcon(icon_fb142402035522e0409e58e42d9bfaef);
+            
+    
+            var marker_863e225b67eed7964560d8468e397aad = L.marker(
+                [35.30807679999999, -80.63905419999999],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_a07f8ffcffeff16056a7d483bad928a1 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_58ec25627962501dd295253c7f926b8f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9d00093ddbbd7fc751150b7bfd8002ef = $(`<div id="html_9d00093ddbbd7fc751150b7bfd8002ef" style="width: 100.0%; height: 100.0%;">     <b>HICKORY RIDGE MIDDLE SCHOOL</b><br>     Adviser: Brenda Eason<br>     Yearbook Time: N/A     </div>`)[0];
+                popup_58ec25627962501dd295253c7f926b8f.setContent(html_9d00093ddbbd7fc751150b7bfd8002ef);
+            
+        
+
+        marker_863e225b67eed7964560d8468e397aad.bindPopup(popup_58ec25627962501dd295253c7f926b8f)
+        ;
+
+        
+    
+    
+            marker_863e225b67eed7964560d8468e397aad.bindTooltip(
+                `<div>
+                     HICKORY RIDGE MIDDLE SCHOOL
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_863e225b67eed7964560d8468e397aad.setIcon(icon_a07f8ffcffeff16056a7d483bad928a1);
+            
+    
+            var marker_40c2e9aabd9319e14e871b02795873b1 = L.marker(
+                [35.361123, -80.70654119999999],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_d60a1bdb454547e49cdb9dd7a96000ac = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d0341b78178ecf1ae2845428b6c02d51 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9d94e95c398af0fa98ac89cea1eac346 = $(`<div id="html_9d94e95c398af0fa98ac89cea1eac346" style="width: 100.0%; height: 100.0%;">     <b>HOPE ACADEMY</b><br>     Adviser: Madison White<br>     Yearbook Time: 10:10-11:10 Monday, 1:50-3:00 Wednesday     </div>`)[0];
+                popup_d0341b78178ecf1ae2845428b6c02d51.setContent(html_9d94e95c398af0fa98ac89cea1eac346);
+            
+        
+
+        marker_40c2e9aabd9319e14e871b02795873b1.bindPopup(popup_d0341b78178ecf1ae2845428b6c02d51)
+        ;
+
+        
+    
+    
+            marker_40c2e9aabd9319e14e871b02795873b1.bindTooltip(
+                `<div>
+                     HOPE ACADEMY
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_40c2e9aabd9319e14e871b02795873b1.setIcon(icon_d60a1bdb454547e49cdb9dd7a96000ac);
+            
+    
+            var marker_e08bcfd101e1581e35624ff6e9b57078 = L.marker(
+                [35.3797528, -80.9104041],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_ceeba101b4d5541529e4d8b83ba5cc21 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_93fa799e277feabd90befa613a9e15e2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8b2d82b8dca318f7784d68478712828b = $(`<div id="html_8b2d82b8dca318f7784d68478712828b" style="width: 100.0%; height: 100.0%;">     <b>HOPEWELL HIGH SCHOOL</b><br>     Adviser: Ronald Smith<br>     Yearbook Time: N/A     </div>`)[0];
+                popup_93fa799e277feabd90befa613a9e15e2.setContent(html_8b2d82b8dca318f7784d68478712828b);
+            
+        
+
+        marker_e08bcfd101e1581e35624ff6e9b57078.bindPopup(popup_93fa799e277feabd90befa613a9e15e2)
+        ;
+
+        
+    
+    
+            marker_e08bcfd101e1581e35624ff6e9b57078.bindTooltip(
+                `<div>
+                     HOPEWELL HIGH SCHOOL
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_e08bcfd101e1581e35624ff6e9b57078.setIcon(icon_ceeba101b4d5541529e4d8b83ba5cc21);
+            
+    
+            var marker_881c231c705bfb5c94f7b2ed974e12d6 = L.marker(
+                [34.8946675, -80.7976338],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_4c50fe2c87a71773b9133d505eaa6e49 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1caa7df8d5e20756105d0583d4f89088 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c59cdab2b7f1be93719a2415b9a1c10c = $(`<div id="html_c59cdab2b7f1be93719a2415b9a1c10c" style="width: 100.0%; height: 100.0%;">     <b>INDIAN LAND HIGH SCHOOL</b><br>     Adviser: LeaAnn Jules<br>     Yearbook Time: 12:00-2:06     </div>`)[0];
+                popup_1caa7df8d5e20756105d0583d4f89088.setContent(html_c59cdab2b7f1be93719a2415b9a1c10c);
+            
+        
+
+        marker_881c231c705bfb5c94f7b2ed974e12d6.bindPopup(popup_1caa7df8d5e20756105d0583d4f89088)
+        ;
+
+        
+    
+    
+            marker_881c231c705bfb5c94f7b2ed974e12d6.bindTooltip(
+                `<div>
+                     INDIAN LAND HIGH SCHOOL
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_881c231c705bfb5c94f7b2ed974e12d6.setIcon(icon_4c50fe2c87a71773b9133d505eaa6e49);
+            
+    
+            var marker_1531b2dee15f509fe814b4ef92bee375 = L.marker(
+                [35.6692536, -80.85152],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_450a2609d1e4c05e9a7d7e6592dcba9c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_aaa2044ec30c2595a4d1d69537bbcf11 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2e998340fb54cac3471bbede4c3f4180 = $(`<div id="html_2e998340fb54cac3471bbede4c3f4180" style="width: 100.0%; height: 100.0%;">     <b>IREDELL CHARTER ACADEMY</b><br>     Adviser: Mary Hart<br>     Yearbook Time: 9:00-10:00     </div>`)[0];
+                popup_aaa2044ec30c2595a4d1d69537bbcf11.setContent(html_2e998340fb54cac3471bbede4c3f4180);
+            
+        
+
+        marker_1531b2dee15f509fe814b4ef92bee375.bindPopup(popup_aaa2044ec30c2595a4d1d69537bbcf11)
+        ;
+
+        
+    
+    
+            marker_1531b2dee15f509fe814b4ef92bee375.bindTooltip(
+                `<div>
+                     IREDELL CHARTER ACADEMY
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_1531b2dee15f509fe814b4ef92bee375.setIcon(icon_450a2609d1e4c05e9a7d7e6592dcba9c);
+            
+    
+            var marker_3284a177a3df36f26cab4d5710ce4bee = L.marker(
+                [35.3654551, -80.5940526],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_89fd1490232bb927bfb529f0adfcd5e6 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a3e40749b591397d153a901e3120a709 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_54bac73fb26f700197c08257ff56c29a = $(`<div id="html_54bac73fb26f700197c08257ff56c29a" style="width: 100.0%; height: 100.0%;">     <b>J N FRIES MIDDLE SCHOOL</b><br>     Adviser: Katie Walker<br>     Yearbook Time: 8:00-8:40 Tuesday     </div>`)[0];
+                popup_a3e40749b591397d153a901e3120a709.setContent(html_54bac73fb26f700197c08257ff56c29a);
+            
+        
+
+        marker_3284a177a3df36f26cab4d5710ce4bee.bindPopup(popup_a3e40749b591397d153a901e3120a709)
+        ;
+
+        
+    
+    
+            marker_3284a177a3df36f26cab4d5710ce4bee.bindTooltip(
+                `<div>
+                     J N FRIES MIDDLE SCHOOL
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_3284a177a3df36f26cab4d5710ce4bee.setIcon(icon_89fd1490232bb927bfb529f0adfcd5e6);
+            
+    
+            var marker_a8fc48e7aae61022edc96033fa380081 = L.marker(
+                [35.6133514, -81.3708754],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_e7ce0f7cc0b9bbfe6fb99bbd191923a2 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c9d7f8109230bae5b804bb29f424a76f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4187af4c898b8b9a5c68b5f323dc9fde = $(`<div id="html_4187af4c898b8b9a5c68b5f323dc9fde" style="width: 100.0%; height: 100.0%;">     <b>JACOBS FORK MIDDLE SCHOOL</b><br>     Adviser: Karen Chester<br>     Yearbook Time: Every day but Wednesday, I hope. Otherwise only Thursday and Friday     </div>`)[0];
+                popup_c9d7f8109230bae5b804bb29f424a76f.setContent(html_4187af4c898b8b9a5c68b5f323dc9fde);
+            
+        
+
+        marker_a8fc48e7aae61022edc96033fa380081.bindPopup(popup_c9d7f8109230bae5b804bb29f424a76f)
+        ;
+
+        
+    
+    
+            marker_a8fc48e7aae61022edc96033fa380081.bindTooltip(
+                `<div>
+                     JACOBS FORK MIDDLE SCHOOL
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_a8fc48e7aae61022edc96033fa380081.setIcon(icon_e7ce0f7cc0b9bbfe6fb99bbd191923a2);
+            
+    
+            var marker_3ca7485ad74920936416e8a0f59c5ee2 = L.marker(
+                [35.3618068, -80.66243759999999],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_da7372e6d605c0ba99bc73bf32d2e746 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f4f815c79a50cc9c16b0e107d4287c80 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_dfe183d4ae5557746d93c5334127d6be = $(`<div id="html_dfe183d4ae5557746d93c5334127d6be" style="width: 100.0%; height: 100.0%;">     <b>JAY M ROBINSON HIGH SCHOOL</b><br>     Adviser: Farrah Milby<br>     Yearbook Time: 12:50-2:15     </div>`)[0];
+                popup_f4f815c79a50cc9c16b0e107d4287c80.setContent(html_dfe183d4ae5557746d93c5334127d6be);
+            
+        
+
+        marker_3ca7485ad74920936416e8a0f59c5ee2.bindPopup(popup_f4f815c79a50cc9c16b0e107d4287c80)
+        ;
+
+        
+    
+    
+            marker_3ca7485ad74920936416e8a0f59c5ee2.bindTooltip(
+                `<div>
+                     JAY M ROBINSON HIGH SCHOOL
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_3ca7485ad74920936416e8a0f59c5ee2.setIcon(icon_da7372e6d605c0ba99bc73bf32d2e746);
+            
+    
+            var marker_50ddd806c03192b40890617b9f8575ab = L.marker(
+                [35.5807259, -80.8976315],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_2ad4b29b6ffae48a9b166d381376aad4 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_7e07281564c2c6274184b3b7f6722e66 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_34764a705981b2ea3f0f8d26580ac5d1 = $(`<div id="html_34764a705981b2ea3f0f8d26580ac5d1" style="width: 100.0%; height: 100.0%;">     <b>LAKE NORMAN ELEMENTARY SCHOOL</b><br>     Adviser: Amanda Baer<br>     Yearbook Time: N/A     </div>`)[0];
+                popup_7e07281564c2c6274184b3b7f6722e66.setContent(html_34764a705981b2ea3f0f8d26580ac5d1);
+            
+        
+
+        marker_50ddd806c03192b40890617b9f8575ab.bindPopup(popup_7e07281564c2c6274184b3b7f6722e66)
+        ;
+
+        
+    
+    
+            marker_50ddd806c03192b40890617b9f8575ab.bindTooltip(
+                `<div>
+                     LAKE NORMAN ELEMENTARY SCHOOL
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_50ddd806c03192b40890617b9f8575ab.setIcon(icon_2ad4b29b6ffae48a9b166d381376aad4);
+            
+    
+            var marker_a08c1294aa994f2bed66f92e36ec61a4 = L.marker(
+                [35.5963827, -80.90210739999999],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_27810c3032efba61685c4994aa0c6f09 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c78d1d99e708adab8322004a5114f325 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b913e1f50fab2f942f02cb1364d01b30 = $(`<div id="html_b913e1f50fab2f942f02cb1364d01b30" style="width: 100.0%; height: 100.0%;">     <b>LAKE NORMAN HIGH SCHOOL</b><br>     Adviser: Leah Baisden<br>     Yearbook Time: 8:30-9:50     </div>`)[0];
+                popup_c78d1d99e708adab8322004a5114f325.setContent(html_b913e1f50fab2f942f02cb1364d01b30);
+            
+        
+
+        marker_a08c1294aa994f2bed66f92e36ec61a4.bindPopup(popup_c78d1d99e708adab8322004a5114f325)
+        ;
+
+        
+    
+    
+            marker_a08c1294aa994f2bed66f92e36ec61a4.bindTooltip(
+                `<div>
+                     LAKE NORMAN HIGH SCHOOL
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_a08c1294aa994f2bed66f92e36ec61a4.setIcon(icon_27810c3032efba61685c4994aa0c6f09);
+            
+    
+            var marker_6096f3d4d8cc56184ea9d593f8e16fe1 = L.marker(
+                [35.6078912, -80.8867743],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_c8ff79781578467acb0facfe6a559e58 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_fb3271fc1abb3a60d2a6d78585ecbbbf = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d45e4a475e6fcac856ae060fca7b086e = $(`<div id="html_d45e4a475e6fcac856ae060fca7b086e" style="width: 100.0%; height: 100.0%;">     <b>LAKESHORE ELEMENTARY SCHOOL</b><br>     Adviser: Lauren Dillon<br>     Yearbook Time: After school, day to be determined!     </div>`)[0];
+                popup_fb3271fc1abb3a60d2a6d78585ecbbbf.setContent(html_d45e4a475e6fcac856ae060fca7b086e);
+            
+        
+
+        marker_6096f3d4d8cc56184ea9d593f8e16fe1.bindPopup(popup_fb3271fc1abb3a60d2a6d78585ecbbbf)
+        ;
+
+        
+    
+    
+            marker_6096f3d4d8cc56184ea9d593f8e16fe1.bindTooltip(
+                `<div>
+                     LAKESHORE ELEMENTARY SCHOOL
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_6096f3d4d8cc56184ea9d593f8e16fe1.setIcon(icon_c8ff79781578467acb0facfe6a559e58);
+            
+    
+            var marker_2afa42bbfaaee3aedb0dd1d47efcfe13 = L.marker(
+                [35.607537, -80.88827770000002],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_950aaa4456514c9d4a60751f68b1e439 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f742e70e7c44d454aa6c27372b090edf = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5ce52bae84187c64876707379cbebb15 = $(`<div id="html_5ce52bae84187c64876707379cbebb15" style="width: 100.0%; height: 100.0%;">     <b>LAKESHORE MIDDLE SCHOOL</b><br>     Adviser: Ashley Dover-Boria<br>     Yearbook Time: 10:53-11:23 B Day     </div>`)[0];
+                popup_f742e70e7c44d454aa6c27372b090edf.setContent(html_5ce52bae84187c64876707379cbebb15);
+            
+        
+
+        marker_2afa42bbfaaee3aedb0dd1d47efcfe13.bindPopup(popup_f742e70e7c44d454aa6c27372b090edf)
+        ;
+
+        
+    
+    
+            marker_2afa42bbfaaee3aedb0dd1d47efcfe13.bindTooltip(
+                `<div>
+                     LAKESHORE MIDDLE SCHOOL
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_2afa42bbfaaee3aedb0dd1d47efcfe13.setIcon(icon_950aaa4456514c9d4a60751f68b1e439);
+            
+    
+            var marker_0633e2b13baec6846ee58ecf31314d65 = L.marker(
+                [35.5626755, -80.85556],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_b4764d57022bd84243e6a22506d9a5af = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b3d3ae154a303e1088a7262fa6dc9ea7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6aac1600f64df5e8e28564c664c98341 = $(`<div id="html_6aac1600f64df5e8e28564c664c98341" style="width: 100.0%; height: 100.0%;">     <b>LANGTREE CHARTER ACADEMY</b><br>     Adviser: Allyson Greer<br>     Yearbook Time: 8:59-9:50     </div>`)[0];
+                popup_b3d3ae154a303e1088a7262fa6dc9ea7.setContent(html_6aac1600f64df5e8e28564c664c98341);
+            
+        
+
+        marker_0633e2b13baec6846ee58ecf31314d65.bindPopup(popup_b3d3ae154a303e1088a7262fa6dc9ea7)
+        ;
+
+        
+    
+    
+            marker_0633e2b13baec6846ee58ecf31314d65.bindTooltip(
+                `<div>
+                     LANGTREE CHARTER ACADEMY
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_0633e2b13baec6846ee58ecf31314d65.setIcon(icon_b4764d57022bd84243e6a22506d9a5af);
+            
+    
+            var marker_f5f438e277ea7f8cd6840db305b0ced5 = L.marker(
+                [35.5411896, -80.8652903],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_bd860d90c0a37513e62c0613d25e0710 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_db37af34b383a583e32922f2d3b3434f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9e714fc1291179d087da53c1fed7ab5f = $(`<div id="html_9e714fc1291179d087da53c1fed7ab5f" style="width: 100.0%; height: 100.0%;">     <b>LANGTREE CHARTER ACADEMY LOWER SCHOOL</b><br>     Adviser: Nicole Mullen<br>     Yearbook Time: N/A     </div>`)[0];
+                popup_db37af34b383a583e32922f2d3b3434f.setContent(html_9e714fc1291179d087da53c1fed7ab5f);
+            
+        
+
+        marker_f5f438e277ea7f8cd6840db305b0ced5.bindPopup(popup_db37af34b383a583e32922f2d3b3434f)
+        ;
+
+        
+    
+    
+            marker_f5f438e277ea7f8cd6840db305b0ced5.bindTooltip(
+                `<div>
+                     LANGTREE CHARTER ACADEMY LOWER SCHOOL
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_f5f438e277ea7f8cd6840db305b0ced5.setIcon(icon_bd860d90c0a37513e62c0613d25e0710);
+            
+    
+            var marker_b5e8620cc7413ebb6acf6f4c1182237b = L.marker(
+                [35.532194, -80.8283486],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_ddf1b40cd8f483a2ce6139db18a6981c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_614e1821147887650ac37deb2b96240f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0e8215a4b7255df0c76c59342b4da5de = $(`<div id="html_0e8215a4b7255df0c76c59342b4da5de" style="width: 100.0%; height: 100.0%;">     <b>LIBERTY PREPARATORY CHRISTIAN ACADEMY 6-12</b><br>     Adviser: Samantha Stoebling<br>     Yearbook Time: 2:00-3:00 Monday, Tuesday, Thursday     </div>`)[0];
+                popup_614e1821147887650ac37deb2b96240f.setContent(html_0e8215a4b7255df0c76c59342b4da5de);
+            
+        
+
+        marker_b5e8620cc7413ebb6acf6f4c1182237b.bindPopup(popup_614e1821147887650ac37deb2b96240f)
+        ;
+
+        
+    
+    
+            marker_b5e8620cc7413ebb6acf6f4c1182237b.bindTooltip(
+                `<div>
+                     LIBERTY PREPARATORY CHRISTIAN ACADEMY 6-12
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_b5e8620cc7413ebb6acf6f4c1182237b.setIcon(icon_ddf1b40cd8f483a2ce6139db18a6981c);
+            
+    
+            var marker_de1f026d0c6b4ca788f7945ca8415f9e = L.marker(
+                [35.532194, -80.8283486],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_871b3b518f5204ab98b56c3c7ed9eb19 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_96fb1a031414af418967d5b9ba167e3a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_cc54e3acecb6ac6b8d1a135c1c8be268 = $(`<div id="html_cc54e3acecb6ac6b8d1a135c1c8be268" style="width: 100.0%; height: 100.0%;">     <b>LIBERTY PREPARATORY CHRISTIAN ACADEMY K-5</b><br>     Adviser: Samantha Stoebling<br>     Yearbook Time: N/A     </div>`)[0];
+                popup_96fb1a031414af418967d5b9ba167e3a.setContent(html_cc54e3acecb6ac6b8d1a135c1c8be268);
+            
+        
+
+        marker_de1f026d0c6b4ca788f7945ca8415f9e.bindPopup(popup_96fb1a031414af418967d5b9ba167e3a)
+        ;
+
+        
+    
+    
+            marker_de1f026d0c6b4ca788f7945ca8415f9e.bindTooltip(
+                `<div>
+                     LIBERTY PREPARATORY CHRISTIAN ACADEMY K-5
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_de1f026d0c6b4ca788f7945ca8415f9e.setIcon(icon_871b3b518f5204ab98b56c3c7ed9eb19);
+            
+    
+            var marker_ab09a68c0ba6676997bd680da47ea71a = L.marker(
+                [35.5812753, -81.2277873],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_98695bd743e87fb379bfe05b39b8951c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_094e8b33bc989cbd1799684b0eadbc04 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0362a4a54e744af0d1d2dd1d631e3676 = $(`<div id="html_0362a4a54e744af0d1d2dd1d631e3676" style="width: 100.0%; height: 100.0%;">     <b>MAIDEN HIGH SCHOOL</b><br>     Adviser: Elizabeth Taylor<br>     Yearbook Time: 9:15-10:50 M-Th, 9:08-10:33 F     </div>`)[0];
+                popup_094e8b33bc989cbd1799684b0eadbc04.setContent(html_0362a4a54e744af0d1d2dd1d631e3676);
+            
+        
+
+        marker_ab09a68c0ba6676997bd680da47ea71a.bindPopup(popup_094e8b33bc989cbd1799684b0eadbc04)
+        ;
+
+        
+    
+    
+            marker_ab09a68c0ba6676997bd680da47ea71a.bindTooltip(
+                `<div>
+                     MAIDEN HIGH SCHOOL
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_ab09a68c0ba6676997bd680da47ea71a.setIcon(icon_98695bd743e87fb379bfe05b39b8951c);
+            
+    
+            var marker_8fe6212b5418a4b7b8447cd08b218b02 = L.marker(
+                [35.5807903, -81.2147313],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_06579fa61a602d4085a242f741fee85f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b1f34d8b74b96571c412a26d83e18005 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_35e8b2f4b566a307caf1857948c784fd = $(`<div id="html_35e8b2f4b566a307caf1857948c784fd" style="width: 100.0%; height: 100.0%;">     <b>MAIDEN MIDDLE SCHOOL</b><br>     Adviser: Audrey Edwards<br>     Yearbook Time: N/A     </div>`)[0];
+                popup_b1f34d8b74b96571c412a26d83e18005.setContent(html_35e8b2f4b566a307caf1857948c784fd);
+            
+        
+
+        marker_8fe6212b5418a4b7b8447cd08b218b02.bindPopup(popup_b1f34d8b74b96571c412a26d83e18005)
+        ;
+
+        
+    
+    
+            marker_8fe6212b5418a4b7b8447cd08b218b02.bindTooltip(
+                `<div>
+                     MAIDEN MIDDLE SCHOOL
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_8fe6212b5418a4b7b8447cd08b218b02.setIcon(icon_06579fa61a602d4085a242f741fee85f);
+            
+    
+            var marker_3e40b4497f2ff3fa93a9abe1b4213ec7 = L.marker(
+                [34.99968399999999, -80.8088456],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_2958b9bd5a2166a7c4a6a6cb21ffbd3f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_92c273b55a7980f5e1132182ece0ec8e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_cbcc4d411f936e123c2cbd16f74c10ba = $(`<div id="html_cbcc4d411f936e123c2cbd16f74c10ba" style="width: 100.0%; height: 100.0%;">     <b>MARVIN ELEMENTARY SCHOOL</b><br>     Adviser: Christiane Gibbons<br>     Yearbook Time: N/A     </div>`)[0];
+                popup_92c273b55a7980f5e1132182ece0ec8e.setContent(html_cbcc4d411f936e123c2cbd16f74c10ba);
+            
+        
+
+        marker_3e40b4497f2ff3fa93a9abe1b4213ec7.bindPopup(popup_92c273b55a7980f5e1132182ece0ec8e)
+        ;
+
+        
+    
+    
+            marker_3e40b4497f2ff3fa93a9abe1b4213ec7.bindTooltip(
+                `<div>
+                     MARVIN ELEMENTARY SCHOOL
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_3e40b4497f2ff3fa93a9abe1b4213ec7.setIcon(icon_2958b9bd5a2166a7c4a6a6cb21ffbd3f);
+            
+    
+            var marker_dc27bcd06e4f26f9a799983d0012bcf2 = L.marker(
+                [34.9741209, -80.7957548],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_776b53a37fe3693a51b038e9bd819895 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_0a6b0ca4d59286743326fb85ed12b396 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_56c85cad08f9e3e129281c7feee3c631 = $(`<div id="html_56c85cad08f9e3e129281c7feee3c631" style="width: 100.0%; height: 100.0%;">     <b>MARVIN RIDGE HIGH SCHOOL</b><br>     Adviser: Marisa Schmalfeldt<br>     Yearbook Time: 8:15-9:45     </div>`)[0];
+                popup_0a6b0ca4d59286743326fb85ed12b396.setContent(html_56c85cad08f9e3e129281c7feee3c631);
+            
+        
+
+        marker_dc27bcd06e4f26f9a799983d0012bcf2.bindPopup(popup_0a6b0ca4d59286743326fb85ed12b396)
+        ;
+
+        
+    
+    
+            marker_dc27bcd06e4f26f9a799983d0012bcf2.bindTooltip(
+                `<div>
+                     MARVIN RIDGE HIGH SCHOOL
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_dc27bcd06e4f26f9a799983d0012bcf2.setIcon(icon_776b53a37fe3693a51b038e9bd819895);
+            
+    
+            var marker_e9ba4b498e0ca668e89d25f2cb3b5528 = L.marker(
+                [35.3933863, -80.8409089],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_0e879b809201a5e13c9fe58db52f64ec = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4c8b3ddac31006ab19d83ec22853526a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_abf8abea7beb6128b3bf60e37bb72ae2 = $(`<div id="html_abf8abea7beb6128b3bf60e37bb72ae2" style="width: 100.0%; height: 100.0%;">     <b>MERANCAS MIDDLE COLLEGE HIGH SCHOOL</b><br>     Adviser: Shellie Bryant<br>     Yearbook Time: Every other Friday as a club     </div>`)[0];
+                popup_4c8b3ddac31006ab19d83ec22853526a.setContent(html_abf8abea7beb6128b3bf60e37bb72ae2);
+            
+        
+
+        marker_e9ba4b498e0ca668e89d25f2cb3b5528.bindPopup(popup_4c8b3ddac31006ab19d83ec22853526a)
+        ;
+
+        
+    
+    
+            marker_e9ba4b498e0ca668e89d25f2cb3b5528.bindTooltip(
+                `<div>
+                     MERANCAS MIDDLE COLLEGE HIGH SCHOOL
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_e9ba4b498e0ca668e89d25f2cb3b5528.setIcon(icon_0e879b809201a5e13c9fe58db52f64ec);
+            
+    
+            var marker_52de3f354d27e6b1cc1e6bc2824ed7f8 = L.marker(
+                [35.6510473, -81.0885729],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_d303c43b86465103517048696e98f022 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_80324704709a5e51c238563f44560240 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c538495d720b7b57b777a154ec7df1e4 = $(`<div id="html_c538495d720b7b57b777a154ec7df1e4" style="width: 100.0%; height: 100.0%;">     <b>MILL CREEK MIDDLE SCHOOL</b><br>     Adviser: Lori Sweet<br>     Yearbook Time: 7:30-8:00     </div>`)[0];
+                popup_80324704709a5e51c238563f44560240.setContent(html_c538495d720b7b57b777a154ec7df1e4);
+            
+        
+
+        marker_52de3f354d27e6b1cc1e6bc2824ed7f8.bindPopup(popup_80324704709a5e51c238563f44560240)
+        ;
+
+        
+    
+    
+            marker_52de3f354d27e6b1cc1e6bc2824ed7f8.bindTooltip(
+                `<div>
+                     MILL CREEK MIDDLE SCHOOL
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_52de3f354d27e6b1cc1e6bc2824ed7f8.setIcon(icon_d303c43b86465103517048696e98f022);
+            
+    
+            var marker_f1a9fc5078e30835f5328d2d71829379 = L.marker(
+                [35.5529335, -80.7830338],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_1de7b81586d8559bcd1359fdd5200481 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e36132babc758846e3534bbe0086d2a7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8a5eaeb4ade913aced4355fe70a11b2b = $(`<div id="html_8a5eaeb4ade913aced4355fe70a11b2b" style="width: 100.0%; height: 100.0%;">     <b>MOORESVILLE INTERMEDIATE SCHOOL</b><br>     Adviser: Amanda Golden<br>     Yearbook Time: N/A     </div>`)[0];
+                popup_e36132babc758846e3534bbe0086d2a7.setContent(html_8a5eaeb4ade913aced4355fe70a11b2b);
+            
+        
+
+        marker_f1a9fc5078e30835f5328d2d71829379.bindPopup(popup_e36132babc758846e3534bbe0086d2a7)
+        ;
+
+        
+    
+    
+            marker_f1a9fc5078e30835f5328d2d71829379.bindTooltip(
+                `<div>
+                     MOORESVILLE INTERMEDIATE SCHOOL
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_f1a9fc5078e30835f5328d2d71829379.setIcon(icon_1de7b81586d8559bcd1359fdd5200481);
+            
+    
+            var marker_34b3b40bff58810460e8c5cfc29454d2 = L.marker(
+                [35.5549383, -80.78833329999999],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_eeb92993243f4cede99acdabdffd6938 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5091f7fd31aeb4ed9c6883ff292a8acc = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_17c5fd227f6380a6473591dc4e1f08eb = $(`<div id="html_17c5fd227f6380a6473591dc4e1f08eb" style="width: 100.0%; height: 100.0%;">     <b>MOORESVILLE MIDDLE SCHOOL</b><br>     Adviser: Stephanie Roseman<br>     Yearbook Time: 8:00-8:45     </div>`)[0];
+                popup_5091f7fd31aeb4ed9c6883ff292a8acc.setContent(html_17c5fd227f6380a6473591dc4e1f08eb);
+            
+        
+
+        marker_34b3b40bff58810460e8c5cfc29454d2.bindPopup(popup_5091f7fd31aeb4ed9c6883ff292a8acc)
+        ;
+
+        
+    
+    
+            marker_34b3b40bff58810460e8c5cfc29454d2.bindTooltip(
+                `<div>
+                     MOORESVILLE MIDDLE SCHOOL
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_34b3b40bff58810460e8c5cfc29454d2.setIcon(icon_eeb92993243f4cede99acdabdffd6938);
+            
+    
+            var marker_6c143f1d69b49fa96f83a8731a368e4b = L.marker(
+                [35.4104828, -80.4820124],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_349ca5fd32c89a632e0e7fc7ecb4efab = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c17ba12ffcb41c189ac3dd4aba15345e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a9a9907e479ea0cadf2611897ce734a2 = $(`<div id="html_a9a9907e479ea0cadf2611897ce734a2" style="width: 100.0%; height: 100.0%;">     <b>MOUNT PLEASANT MIDDLE SCHOOL</b><br>     Adviser: Lyndsay Crowder<br>     Yearbook Time: 8:15-9:00     </div>`)[0];
+                popup_c17ba12ffcb41c189ac3dd4aba15345e.setContent(html_a9a9907e479ea0cadf2611897ce734a2);
+            
+        
+
+        marker_6c143f1d69b49fa96f83a8731a368e4b.bindPopup(popup_c17ba12ffcb41c189ac3dd4aba15345e)
+        ;
+
+        
+    
+    
+            marker_6c143f1d69b49fa96f83a8731a368e4b.bindTooltip(
+                `<div>
+                     MOUNT PLEASANT MIDDLE SCHOOL
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_6c143f1d69b49fa96f83a8731a368e4b.setIcon(icon_349ca5fd32c89a632e0e7fc7ecb4efab);
+            
+    
+            var marker_cc1fd4cdb191684e9a0d92fda08febf0 = L.marker(
+                [35.730874, -81.22574399999999],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_d262e9f740f5204f1b08358c50442ef7 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_19f966f9eac9c0906c0f77c16e553a54 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_aa8039c0f0349f3878a50c19d00395dd = $(`<div id="html_aa8039c0f0349f3878a50c19d00395dd" style="width: 100.0%; height: 100.0%;">     <b>NEWTON-CONOVER MIDDLE SCHOOL</b><br>     Adviser: Gill Reese<br>     Yearbook Time: 1-2 times a month for 35 minutes during the school day for clubs.     </div>`)[0];
+                popup_19f966f9eac9c0906c0f77c16e553a54.setContent(html_aa8039c0f0349f3878a50c19d00395dd);
+            
+        
+
+        marker_cc1fd4cdb191684e9a0d92fda08febf0.bindPopup(popup_19f966f9eac9c0906c0f77c16e553a54)
+        ;
+
+        
+    
+    
+            marker_cc1fd4cdb191684e9a0d92fda08febf0.bindTooltip(
+                `<div>
+                     NEWTON-CONOVER MIDDLE SCHOOL
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_cc1fd4cdb191684e9a0d92fda08febf0.setIcon(icon_d262e9f740f5204f1b08358c50442ef7);
+            
+    
+            var marker_3a908aa50bf5bec7aca0199e496f9d28 = L.marker(
+                [35.5349577, -81.11926280000002],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_6696bb7571adeadf0c1ca029a0d494f8 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_496619e7a3616d6695071be5b3dbc684 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_37e2beca24420b1419d441a2b7defecc = $(`<div id="html_37e2beca24420b1419d441a2b7defecc" style="width: 100.0%; height: 100.0%;">     <b>NORTH LINCOLN HIGH SCHOOL</b><br>     Adviser: Rylee Burchfield<br>     Yearbook Time: 11:30-1:30, LUNCH 12:05     </div>`)[0];
+                popup_496619e7a3616d6695071be5b3dbc684.setContent(html_37e2beca24420b1419d441a2b7defecc);
+            
+        
+
+        marker_3a908aa50bf5bec7aca0199e496f9d28.bindPopup(popup_496619e7a3616d6695071be5b3dbc684)
+        ;
+
+        
+    
+    
+            marker_3a908aa50bf5bec7aca0199e496f9d28.bindTooltip(
+                `<div>
+                     NORTH LINCOLN HIGH SCHOOL
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_3a908aa50bf5bec7aca0199e496f9d28.setIcon(icon_6696bb7571adeadf0c1ca029a0d494f8);
+            
+    
+            var marker_4ca936da0958f84f8e9dd6591c89baab = L.marker(
+                [35.5117475, -81.1202345],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_792b219aa72d76f006aacb38b0678c13 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_dd0307c82b98056e5abba257741673e1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3fa41c8e3e42ff52b879132cde6ff6bb = $(`<div id="html_3fa41c8e3e42ff52b879132cde6ff6bb" style="width: 100.0%; height: 100.0%;">     <b>NORTH LINCOLN MIDDLE SCHOOL</b><br>     Adviser: Meghan Buckman<br>     Yearbook Time: 2:25-2:53 every other Friday     </div>`)[0];
+                popup_dd0307c82b98056e5abba257741673e1.setContent(html_3fa41c8e3e42ff52b879132cde6ff6bb);
+            
+        
+
+        marker_4ca936da0958f84f8e9dd6591c89baab.bindPopup(popup_dd0307c82b98056e5abba257741673e1)
+        ;
+
+        
+    
+    
+            marker_4ca936da0958f84f8e9dd6591c89baab.bindTooltip(
+                `<div>
+                     NORTH LINCOLN MIDDLE SCHOOL
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_4ca936da0958f84f8e9dd6591c89baab.setIcon(icon_792b219aa72d76f006aacb38b0678c13);
+            
+    
+            var marker_b09edcf2fc586ecca4db0a6b411f88ed = L.marker(
+                [35.7671274, -81.3244445],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_1033bd7b24283ac6717917f41bff93e3 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e79031fef579968744c198dfe7ffa36c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0dfdccb39ec74d54236b40d829807a3d = $(`<div id="html_0dfdccb39ec74d54236b40d829807a3d" style="width: 100.0%; height: 100.0%;">     <b>NORTHVIEW MIDDLE SCHOOL</b><br>     Adviser: Lindee Parsons<br>     Yearbook Time: N/A     </div>`)[0];
+                popup_e79031fef579968744c198dfe7ffa36c.setContent(html_0dfdccb39ec74d54236b40d829807a3d);
+            
+        
+
+        marker_b09edcf2fc586ecca4db0a6b411f88ed.bindPopup(popup_e79031fef579968744c198dfe7ffa36c)
+        ;
+
+        
+    
+    
+            marker_b09edcf2fc586ecca4db0a6b411f88ed.bindTooltip(
+                `<div>
+                     NORTHVIEW MIDDLE SCHOOL
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_b09edcf2fc586ecca4db0a6b411f88ed.setIcon(icon_1033bd7b24283ac6717917f41bff93e3);
+            
+    
+            var marker_42d2ec3d9dde8367a5150c127df07d28 = L.marker(
+                [35.45315739999999, -80.66507759999999],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_b037fee53406fc27c0c772e637f0566d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_22d3af6dcaefc015fa4a38c940056917 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_bdaf9722b248cce4ca1e1222410499f7 = $(`<div id="html_bdaf9722b248cce4ca1e1222410499f7" style="width: 100.0%; height: 100.0%;">     <b>NORTHWEST CABARRUS MIDDLE SCHOOL</b><br>     Adviser: Amity Cameron<br>     Yearbook Time: 10:04-10:47     </div>`)[0];
+                popup_22d3af6dcaefc015fa4a38c940056917.setContent(html_bdaf9722b248cce4ca1e1222410499f7);
+            
+        
+
+        marker_42d2ec3d9dde8367a5150c127df07d28.bindPopup(popup_22d3af6dcaefc015fa4a38c940056917)
+        ;
+
+        
+    
+    
+            marker_42d2ec3d9dde8367a5150c127df07d28.bindTooltip(
+                `<div>
+                     NORTHWEST CABARRUS MIDDLE SCHOOL
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_42d2ec3d9dde8367a5150c127df07d28.setIcon(icon_b037fee53406fc27c0c772e637f0566d);
+            
+    
+            var marker_5af23fc56b0a89faf1a6c13eebb6140b = L.marker(
+                [35.787031, -80.8715619],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_67ca52902341f2f7c0b5ea6bd957429e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_585dc66687108e35bdbf5539a6331ad0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ca33fe1271cfea94035d0a8178b29e8c = $(`<div id="html_ca33fe1271cfea94035d0a8178b29e8c" style="width: 100.0%; height: 100.0%;">     <b>OAKWOOD MIDDLE SCHOOL</b><br>     Adviser: Lori Geisler<br>     Yearbook Time: Tuesday-Friday during advisory     </div>`)[0];
+                popup_585dc66687108e35bdbf5539a6331ad0.setContent(html_ca33fe1271cfea94035d0a8178b29e8c);
+            
+        
+
+        marker_5af23fc56b0a89faf1a6c13eebb6140b.bindPopup(popup_585dc66687108e35bdbf5539a6331ad0)
+        ;
+
+        
+    
+    
+            marker_5af23fc56b0a89faf1a6c13eebb6140b.bindTooltip(
+                `<div>
+                     OAKWOOD MIDDLE SCHOOL
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_5af23fc56b0a89faf1a6c13eebb6140b.setIcon(icon_67ca52902341f2f7c0b5ea6bd957429e);
+            
+    
+            var marker_f8997df447e9bae170020f7276b07a6b = L.marker(
+                [35.5901286, -80.801609],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_9901971325788e5c3ab6627335e20165 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_fed441917ce48fc98f8597e54762d29b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e1179b87537be859c3a3539dd84d65cb = $(`<div id="html_e1179b87537be859c3a3539dd84d65cb" style="width: 100.0%; height: 100.0%;">     <b>PARK VIEW ELEMENTARY SCHOOL</b><br>     Adviser: Jessy DeFrancisco<br>     Yearbook Time: N/A     </div>`)[0];
+                popup_fed441917ce48fc98f8597e54762d29b.setContent(html_e1179b87537be859c3a3539dd84d65cb);
+            
+        
+
+        marker_f8997df447e9bae170020f7276b07a6b.bindPopup(popup_fed441917ce48fc98f8597e54762d29b)
+        ;
+
+        
+    
+    
+            marker_f8997df447e9bae170020f7276b07a6b.bindTooltip(
+                `<div>
+                     PARK VIEW ELEMENTARY SCHOOL
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_f8997df447e9bae170020f7276b07a6b.setIcon(icon_9901971325788e5c3ab6627335e20165);
+            
+    
+            var marker_59ca6eb49b9da442c3051fe3f1fc47a1 = L.marker(
+                [35.3098501, -80.5848097],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_fa0a91ffecf05f8cb00393950d672cad = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1efd3efe0951e2ca8900ffb8b2d80237 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e0a636b580ec27ed421a594806b56d77 = $(`<div id="html_e0a636b580ec27ed421a594806b56d77" style="width: 100.0%; height: 100.0%;">     <b>PATRIOTS ELEMENTARY SCHOOL</b><br>     Adviser: Kathryn Miller<br>     Yearbook Time: N/A     </div>`)[0];
+                popup_1efd3efe0951e2ca8900ffb8b2d80237.setContent(html_e0a636b580ec27ed421a594806b56d77);
+            
+        
+
+        marker_59ca6eb49b9da442c3051fe3f1fc47a1.bindPopup(popup_1efd3efe0951e2ca8900ffb8b2d80237)
+        ;
+
+        
+    
+    
+            marker_59ca6eb49b9da442c3051fe3f1fc47a1.bindTooltip(
+                `<div>
+                     PATRIOTS ELEMENTARY SCHOOL
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_59ca6eb49b9da442c3051fe3f1fc47a1.setIcon(icon_fa0a91ffecf05f8cb00393950d672cad);
+            
+    
+            var marker_4b5c89c52b42ba39d4fffbdba9619c26 = L.marker(
+                [35.5348435, -80.8462979],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_405d4d21f8865505757eaedbe205e9d8 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1fe682e0cda1610b54c66137c625a751 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c31aac40f07ae635467c487c234c8576 = $(`<div id="html_c31aac40f07ae635467c487c234c8576" style="width: 100.0%; height: 100.0%;">     <b>PINE LAKE PREPARATORY LOWER K-5</b><br>     Adviser: Daniel Alburger<br>     Yearbook Time: 9:05-9:50 M, Tu, Th, Fr, 9:02-9:44 on W     </div>`)[0];
+                popup_1fe682e0cda1610b54c66137c625a751.setContent(html_c31aac40f07ae635467c487c234c8576);
+            
+        
+
+        marker_4b5c89c52b42ba39d4fffbdba9619c26.bindPopup(popup_1fe682e0cda1610b54c66137c625a751)
+        ;
+
+        
+    
+    
+            marker_4b5c89c52b42ba39d4fffbdba9619c26.bindTooltip(
+                `<div>
+                     PINE LAKE PREPARATORY LOWER K-5
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_4b5c89c52b42ba39d4fffbdba9619c26.setIcon(icon_405d4d21f8865505757eaedbe205e9d8);
+            
+    
+            var marker_48e2b00707fe8516326bbc3303feb0ba = L.marker(
+                [35.5348435, -80.8462979],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_142f0875a1d060efacb285aed8d849de = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ea0749873d08b6864e6d7da7e917d4e0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_30cc07bb56fe1d534029d99be886d856 = $(`<div id="html_30cc07bb56fe1d534029d99be886d856" style="width: 100.0%; height: 100.0%;">     <b>PINE LAKE PREPARATORY MIDDLE 6-8</b><br>     Adviser: Daniel Alburger<br>     Yearbook Time: 9:05-9:50 M, Tu, Th, Fr, 9:02-9:44 on W     </div>`)[0];
+                popup_ea0749873d08b6864e6d7da7e917d4e0.setContent(html_30cc07bb56fe1d534029d99be886d856);
+            
+        
+
+        marker_48e2b00707fe8516326bbc3303feb0ba.bindPopup(popup_ea0749873d08b6864e6d7da7e917d4e0)
+        ;
+
+        
+    
+    
+            marker_48e2b00707fe8516326bbc3303feb0ba.bindTooltip(
+                `<div>
+                     PINE LAKE PREPARATORY MIDDLE 6-8
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_48e2b00707fe8516326bbc3303feb0ba.setIcon(icon_142f0875a1d060efacb285aed8d849de);
+            
+    
+            var marker_3e8f13088641007c8d795f5bd751aab7 = L.marker(
+                [35.5348435, -80.8462979],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_dc9e44f7b1e2fb892ed336efb9d47233 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_01a26ae407633bcb84d2061ad89b79e6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1640037e049fce18e9e3d8a725abdb4e = $(`<div id="html_1640037e049fce18e9e3d8a725abdb4e" style="width: 100.0%; height: 100.0%;">     <b>PINE LAKE PREPARATORY UPPER SCHOOL</b><br>     Adviser: Daniel Alburger<br>     Yearbook Time: 9:05-9:50 M, Tu, Th, Fr, 9:02-9:44 on W     </div>`)[0];
+                popup_01a26ae407633bcb84d2061ad89b79e6.setContent(html_1640037e049fce18e9e3d8a725abdb4e);
+            
+        
+
+        marker_3e8f13088641007c8d795f5bd751aab7.bindPopup(popup_01a26ae407633bcb84d2061ad89b79e6)
+        ;
+
+        
+    
+    
+            marker_3e8f13088641007c8d795f5bd751aab7.bindTooltip(
+                `<div>
+                     PINE LAKE PREPARATORY UPPER SCHOOL
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_3e8f13088641007c8d795f5bd751aab7.setIcon(icon_dc9e44f7b1e2fb892ed336efb9d47233);
+            
+    
+            var marker_b8a938a904e22d57c27f5bc050f1144e = L.marker(
+                [35.1104674, -80.763616],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_e1f7a24f66b8c9bdac4fbc56cc4dc9e1 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_6a569bac699e9e4fe1ef05ec337baacc = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_228b7d19412e3a5b5dcd60c02d596aed = $(`<div id="html_228b7d19412e3a5b5dcd60c02d596aed" style="width: 100.0%; height: 100.0%;">     <b>PROVIDENCE HIGH SCHOOL</b><br>     Adviser: Pamela Mann<br>     Yearbook Time: 10:30-12:00 on CMS A days     </div>`)[0];
+                popup_6a569bac699e9e4fe1ef05ec337baacc.setContent(html_228b7d19412e3a5b5dcd60c02d596aed);
+            
+        
+
+        marker_b8a938a904e22d57c27f5bc050f1144e.bindPopup(popup_6a569bac699e9e4fe1ef05ec337baacc)
+        ;
+
+        
+    
+    
+            marker_b8a938a904e22d57c27f5bc050f1144e.bindTooltip(
+                `<div>
+                     PROVIDENCE HIGH SCHOOL
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_b8a938a904e22d57c27f5bc050f1144e.setIcon(icon_e1f7a24f66b8c9bdac4fbc56cc4dc9e1);
+            
+    
+            var marker_004bc4997aefa13eb7bb9e845e21a597 = L.marker(
+                [35.349078, -80.6360631],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_9d68c3e8fda6e2855574473c9aa8625b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_94de4b08fa1fb527da4b0642e5e27a51 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_66f7ed343aa581f8f24cf79a49c6749b = $(`<div id="html_66f7ed343aa581f8f24cf79a49c6749b" style="width: 100.0%; height: 100.0%;">     <b>ROBERTA ROAD MIDDLE SCHOOL</b><br>     Adviser: nan<br>     Yearbook Time: N/A     </div>`)[0];
+                popup_94de4b08fa1fb527da4b0642e5e27a51.setContent(html_66f7ed343aa581f8f24cf79a49c6749b);
+            
+        
+
+        marker_004bc4997aefa13eb7bb9e845e21a597.bindPopup(popup_94de4b08fa1fb527da4b0642e5e27a51)
+        ;
+
+        
+    
+    
+            marker_004bc4997aefa13eb7bb9e845e21a597.bindTooltip(
+                `<div>
+                     ROBERTA ROAD MIDDLE SCHOOL
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_004bc4997aefa13eb7bb9e845e21a597.setIcon(icon_9d68c3e8fda6e2855574473c9aa8625b);
+            
+    
+            var marker_ca4ba57f8477f1b75f6771f42d778ba9 = L.marker(
+                [35.5492307, -80.7828383],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_40c29fb42bd26f790a8b9e3a4af931a4 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_7da6bbe4bf1f2509f114a5a2d230a125 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f1a7a1d2d39c6ae878f54d79fc133497 = $(`<div id="html_f1a7a1d2d39c6ae878f54d79fc133497" style="width: 100.0%; height: 100.0%;">     <b>ROCKY RIVER ELEMENTARY SCHOOL</b><br>     Adviser: Lani Earnhardt<br>     Yearbook Time: N/A     </div>`)[0];
+                popup_7da6bbe4bf1f2509f114a5a2d230a125.setContent(html_f1a7a1d2d39c6ae878f54d79fc133497);
+            
+        
+
+        marker_ca4ba57f8477f1b75f6771f42d778ba9.bindPopup(popup_7da6bbe4bf1f2509f114a5a2d230a125)
+        ;
+
+        
+    
+    
+            marker_ca4ba57f8477f1b75f6771f42d778ba9.bindTooltip(
+                `<div>
+                     ROCKY RIVER ELEMENTARY SCHOOL
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_ca4ba57f8477f1b75f6771f42d778ba9.setIcon(icon_40c29fb42bd26f790a8b9e3a4af931a4);
+            
+    
+            var marker_683e736d51ee8d9f2bc5ab1ef7741495 = L.marker(
+                [35.7459229, -81.29067909999999],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_8e07819d8a51b428fe0be5a08776f3fc = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b6e0404cab44c14b6720858edfcf5bcf = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a63249962d83733a58d92e3318ac83fc = $(`<div id="html_a63249962d83733a58d92e3318ac83fc" style="width: 100.0%; height: 100.0%;">     <b>SAINT STEPHEN LUTHERAN SCHOOL</b><br>     Adviser: Natasha Whitaker<br>     Yearbook Time: N/A     </div>`)[0];
+                popup_b6e0404cab44c14b6720858edfcf5bcf.setContent(html_a63249962d83733a58d92e3318ac83fc);
+            
+        
+
+        marker_683e736d51ee8d9f2bc5ab1ef7741495.bindPopup(popup_b6e0404cab44c14b6720858edfcf5bcf)
+        ;
+
+        
+    
+    
+            marker_683e736d51ee8d9f2bc5ab1ef7741495.bindTooltip(
+                `<div>
+                     SAINT STEPHEN LUTHERAN SCHOOL
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_683e736d51ee8d9f2bc5ab1ef7741495.setIcon(icon_8e07819d8a51b428fe0be5a08776f3fc);
+            
+    
+            var marker_8bfa51251db183cc75694a6cb4af2d33 = L.marker(
+                [35.7721288, -81.26895669999999],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_c18d58690dad9f3236efb2269929d26a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_58b8997a2fd6ee66a23f2b5d1737fc78 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_36adebda016f6dc631777d36f788600b = $(`<div id="html_36adebda016f6dc631777d36f788600b" style="width: 100.0%; height: 100.0%;">     <b>SAINT STEPHENS HIGH SCHOOL</b><br>     Adviser: Christina Carsley<br>     Yearbook Time: 11:13-1:08     </div>`)[0];
+                popup_58b8997a2fd6ee66a23f2b5d1737fc78.setContent(html_36adebda016f6dc631777d36f788600b);
+            
+        
+
+        marker_8bfa51251db183cc75694a6cb4af2d33.bindPopup(popup_58b8997a2fd6ee66a23f2b5d1737fc78)
+        ;
+
+        
+    
+    
+            marker_8bfa51251db183cc75694a6cb4af2d33.bindTooltip(
+                `<div>
+                     SAINT STEPHENS HIGH SCHOOL
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_8bfa51251db183cc75694a6cb4af2d33.setIcon(icon_c18d58690dad9f3236efb2269929d26a);
+            
+    
+            var marker_079add13819415ebd0727973143b50ed = L.marker(
+                [35.6050817, -80.8204774],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_5bcfa94371e711616a12302a78a0c677 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4c4f8f863ada2f7cfaf303d4a92eaaf5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9eb7bac0e5e9dfc3c61e94eaf8a88f57 = $(`<div id="html_9eb7bac0e5e9dfc3c61e94eaf8a88f57" style="width: 100.0%; height: 100.0%;">     <b>SELMA BURKE MIDDLE SCHOOL</b><br>     Adviser: Bethany Burroughs<br>     Yearbook Time: 3:00-4:00 Tuesdays     </div>`)[0];
+                popup_4c4f8f863ada2f7cfaf303d4a92eaaf5.setContent(html_9eb7bac0e5e9dfc3c61e94eaf8a88f57);
+            
+        
+
+        marker_079add13819415ebd0727973143b50ed.bindPopup(popup_4c4f8f863ada2f7cfaf303d4a92eaaf5)
+        ;
+
+        
+    
+    
+            marker_079add13819415ebd0727973143b50ed.bindTooltip(
+                `<div>
+                     SELMA BURKE MIDDLE SCHOOL
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_079add13819415ebd0727973143b50ed.setIcon(icon_5bcfa94371e711616a12302a78a0c677);
+            
+    
+            var marker_5e7397a43d2eed42b28a683c54c330be = L.marker(
+                [35.8210846, -81.45193139999999],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_da91ab6b1a3418a89329e97c20f3cb26 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e93c8896d18c5a2bd1b1914b7d9a0df2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e4d0a292d90c0fe46c34ea4489dad077 = $(`<div id="html_e4d0a292d90c0fe46c34ea4489dad077" style="width: 100.0%; height: 100.0%;">     <b>SOUTH CALDWELL HIGH SCHOOL</b><br>     Adviser: Maddi Prince<br>     Yearbook Time: 7:55-9:30     </div>`)[0];
+                popup_e93c8896d18c5a2bd1b1914b7d9a0df2.setContent(html_e4d0a292d90c0fe46c34ea4489dad077);
+            
+        
+
+        marker_5e7397a43d2eed42b28a683c54c330be.bindPopup(popup_e93c8896d18c5a2bd1b1914b7d9a0df2)
+        ;
+
+        
+    
+    
+            marker_5e7397a43d2eed42b28a683c54c330be.bindTooltip(
+                `<div>
+                     SOUTH CALDWELL HIGH SCHOOL
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_5e7397a43d2eed42b28a683c54c330be.setIcon(icon_da91ab6b1a3418a89329e97c20f3cb26);
+            
+    
+            var marker_5466f86dfcdedbc527b74119d88cdd54 = L.marker(
+                [35.716692, -80.9104583],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_a401ef5035fcd5d48e2ac0ffb9442a48 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_490c704480fae7656572b294c6a8b469 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e3b7c82af27af8e94f30f0803157feb7 = $(`<div id="html_e3b7c82af27af8e94f30f0803157feb7" style="width: 100.0%; height: 100.0%;">     <b>SOUTH IREDELL HIGH SCHOOL</b><br>     Adviser: Madeline Stone<br>     Yearbook Time: 8:30-9:53, editors and I meet during FLEX 11:21-11:56     </div>`)[0];
+                popup_490c704480fae7656572b294c6a8b469.setContent(html_e3b7c82af27af8e94f30f0803157feb7);
+            
+        
+
+        marker_5466f86dfcdedbc527b74119d88cdd54.bindPopup(popup_490c704480fae7656572b294c6a8b469)
+        ;
+
+        
+    
+    
+            marker_5466f86dfcdedbc527b74119d88cdd54.bindTooltip(
+                `<div>
+                     SOUTH IREDELL HIGH SCHOOL
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_5466f86dfcdedbc527b74119d88cdd54.setIcon(icon_a401ef5035fcd5d48e2ac0ffb9442a48);
+            
+    
+            var marker_5b20910fc95e46473ab25d0ebad0612e = L.marker(
+                [35.421902, -80.86785809999999],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_f58a3c166953a1df6cb2f922615d96a4 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_fd19df04c0ec6d9950e2f89c7b4edf86 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2310a83767c0e94e1e456857b68090be = $(`<div id="html_2310a83767c0e94e1e456857b68090be" style="width: 100.0%; height: 100.0%;">     <b>ST MARK CATHOLIC SCHOOL</b><br>     Adviser: Tracey Zimmerman<br>     Yearbook Time: N/A     </div>`)[0];
+                popup_fd19df04c0ec6d9950e2f89c7b4edf86.setContent(html_2310a83767c0e94e1e456857b68090be);
+            
+        
+
+        marker_5b20910fc95e46473ab25d0ebad0612e.bindPopup(popup_fd19df04c0ec6d9950e2f89c7b4edf86)
+        ;
+
+        
+    
+    
+            marker_5b20910fc95e46473ab25d0ebad0612e.bindTooltip(
+                `<div>
+                     ST MARK CATHOLIC SCHOOL
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_5b20910fc95e46473ab25d0ebad0612e.setIcon(icon_f58a3c166953a1df6cb2f922615d96a4);
+            
+    
+            var marker_a743668f0c57bbce05b769871c2588bf = L.marker(
+                [35.8057944, -80.8932912],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_4eec680abb33a963a0705904797f84bc = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_8fe8368fa8239c829750872f6047f6ea = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_42fab892667367828ba8f221b3dddfca = $(`<div id="html_42fab892667367828ba8f221b3dddfca" style="width: 100.0%; height: 100.0%;">     <b>STATESVILLE CHRISTIAN SCHOOL</b><br>     Adviser: Jamie Stuber<br>     Yearbook Time: 1:30-2:55     </div>`)[0];
+                popup_8fe8368fa8239c829750872f6047f6ea.setContent(html_42fab892667367828ba8f221b3dddfca);
+            
+        
+
+        marker_a743668f0c57bbce05b769871c2588bf.bindPopup(popup_8fe8368fa8239c829750872f6047f6ea)
+        ;
+
+        
+    
+    
+            marker_a743668f0c57bbce05b769871c2588bf.bindTooltip(
+                `<div>
+                     STATESVILLE CHRISTIAN SCHOOL
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_a743668f0c57bbce05b769871c2588bf.setIcon(icon_4eec680abb33a963a0705904797f84bc);
+            
+    
+            var marker_ab426142b448f28cccd21c095b5c93f8 = L.marker(
+                [35.8057944, -80.8932912],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_f20a515de249c7d4c0d6312583b6caca = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f829f596b9a5b3246ae917ec711a6434 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_72591a20fa418f7fcfa3c1724475e404 = $(`<div id="html_72591a20fa418f7fcfa3c1724475e404" style="width: 100.0%; height: 100.0%;">     <b>STATESVILLE CHRN ELEMENTARY</b><br>     Adviser: Jamie Stuber<br>     Yearbook Time: N/A     </div>`)[0];
+                popup_f829f596b9a5b3246ae917ec711a6434.setContent(html_72591a20fa418f7fcfa3c1724475e404);
+            
+        
+
+        marker_ab426142b448f28cccd21c095b5c93f8.bindPopup(popup_f829f596b9a5b3246ae917ec711a6434)
+        ;
+
+        
+    
+    
+            marker_ab426142b448f28cccd21c095b5c93f8.bindTooltip(
+                `<div>
+                     STATESVILLE CHRN ELEMENTARY
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_ab426142b448f28cccd21c095b5c93f8.setIcon(icon_f20a515de249c7d4c0d6312583b6caca);
+            
+    
+            var marker_0cd272ae650426b0b5b38d31fe118843 = L.marker(
+                [35.7933863, -80.89242689999999],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_fe08d06f17ecee56b688f472cf905d08 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_30cfd9cba9d727328db62b4caaef10b2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c973439998cdde4602ec467f9c7a62c7 = $(`<div id="html_c973439998cdde4602ec467f9c7a62c7" style="width: 100.0%; height: 100.0%;">     <b>STATESVILLE HIGH SCHOOL</b><br>     Adviser: Madison Heye<br>     Yearbook Time: 1:55-3:30     </div>`)[0];
+                popup_30cfd9cba9d727328db62b4caaef10b2.setContent(html_c973439998cdde4602ec467f9c7a62c7);
+            
+        
+
+        marker_0cd272ae650426b0b5b38d31fe118843.bindPopup(popup_30cfd9cba9d727328db62b4caaef10b2)
+        ;
+
+        
+    
+    
+            marker_0cd272ae650426b0b5b38d31fe118843.bindTooltip(
+                `<div>
+                     STATESVILLE HIGH SCHOOL
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_0cd272ae650426b0b5b38d31fe118843.setIcon(icon_fe08d06f17ecee56b688f472cf905d08);
+            
+    
+            var marker_7eefa16f59ef6a21e23a81086c8d6528 = L.marker(
+                [35.7677457, -81.3079632],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_db33f3fc4d954995f5094fb3f424a4ac = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_098e2b188dc2bce5d1f3476afc754acc = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_fc014ad80f2e0bc1110f1e93a215fbdb = $(`<div id="html_fc014ad80f2e0bc1110f1e93a215fbdb" style="width: 100.0%; height: 100.0%;">     <b>TABERNACLE CHRISTIAN SCHOOL</b><br>     Adviser: Meagan Hildebran<br>     Yearbook Time: N/A     </div>`)[0];
+                popup_098e2b188dc2bce5d1f3476afc754acc.setContent(html_fc014ad80f2e0bc1110f1e93a215fbdb);
+            
+        
+
+        marker_7eefa16f59ef6a21e23a81086c8d6528.bindPopup(popup_098e2b188dc2bce5d1f3476afc754acc)
+        ;
+
+        
+    
+    
+            marker_7eefa16f59ef6a21e23a81086c8d6528.bindTooltip(
+                `<div>
+                     TABERNACLE CHRISTIAN SCHOOL
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_7eefa16f59ef6a21e23a81086c8d6528.setIcon(icon_db33f3fc4d954995f5094fb3f424a4ac);
+            
+    
+            var marker_f8d853ea89c2e95ca990ec6103982486 = L.marker(
+                [35.5830816, -80.8777217],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_76f829fc9be263b4abc61ae1c61e5be8 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_6ad455e33914f5d2d282a41b12a23128 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c05f1b794fd6c798b5061949b827d738 = $(`<div id="html_c05f1b794fd6c798b5061949b827d738" style="width: 100.0%; height: 100.0%;">     <b>THE BRAWLEY SCHOOL AN IB WORLD SCHOOL</b><br>     Adviser: Sarah Abrams Chapman<br>     Yearbook Time: N/A     </div>`)[0];
+                popup_6ad455e33914f5d2d282a41b12a23128.setContent(html_c05f1b794fd6c798b5061949b827d738);
+            
+        
+
+        marker_f8d853ea89c2e95ca990ec6103982486.bindPopup(popup_6ad455e33914f5d2d282a41b12a23128)
+        ;
+
+        
+    
+    
+            marker_f8d853ea89c2e95ca990ec6103982486.bindTooltip(
+                `<div>
+                     THE BRAWLEY SCHOOL AN IB WORLD SCHOOL
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_f8d853ea89c2e95ca990ec6103982486.setIcon(icon_76f829fc9be263b4abc61ae1c61e5be8);
+            
+    
+            var marker_d78561e1439c16eb665101059d907c69 = L.marker(
+                [35.749564, -80.85586119999999],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_eb3a8803a730ae6fec864a90842d8f30 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_46cc52fd9d644a24eb40d7940b1a3feb = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_19717be9b79a8535a6c8fe9caf690f10 = $(`<div id="html_19717be9b79a8535a6c8fe9caf690f10" style="width: 100.0%; height: 100.0%;">     <b>THIRD CREEK MIDDLE SCHOOL</b><br>     Adviser: Erin Trawinski<br>     Yearbook Time: N/A     </div>`)[0];
+                popup_46cc52fd9d644a24eb40d7940b1a3feb.setContent(html_19717be9b79a8535a6c8fe9caf690f10);
+            
+        
+
+        marker_d78561e1439c16eb665101059d907c69.bindPopup(popup_46cc52fd9d644a24eb40d7940b1a3feb)
+        ;
+
+        
+    
+    
+            marker_d78561e1439c16eb665101059d907c69.bindTooltip(
+                `<div>
+                     THIRD CREEK MIDDLE SCHOOL
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_d78561e1439c16eb665101059d907c69.setIcon(icon_eb3a8803a730ae6fec864a90842d8f30);
+            
+    
+            var marker_87096ea54928b1507e7b395beb6a72f5 = L.marker(
+                [35.7384568, -81.3280413],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_5561fb8b62ef683301bd40a3f0953408 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_544bd35c7d5a39dc0ebc134fe22de862 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e4929e846d8b62864f6f93ce74c05df3 = $(`<div id="html_e4929e846d8b62864f6f93ce74c05df3" style="width: 100.0%; height: 100.0%;">     <b>UNIVERSITY CHRISTIAN HIGH SCHOOL</b><br>     Adviser: Kurt Sigmon<br>     Yearbook Time: N/A     </div>`)[0];
+                popup_544bd35c7d5a39dc0ebc134fe22de862.setContent(html_e4929e846d8b62864f6f93ce74c05df3);
+            
+        
+
+        marker_87096ea54928b1507e7b395beb6a72f5.bindPopup(popup_544bd35c7d5a39dc0ebc134fe22de862)
+        ;
+
+        
+    
+    
+            marker_87096ea54928b1507e7b395beb6a72f5.bindTooltip(
+                `<div>
+                     UNIVERSITY CHRISTIAN HIGH SCHOOL
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_87096ea54928b1507e7b395beb6a72f5.setIcon(icon_5561fb8b62ef683301bd40a3f0953408);
+            
+    
+            var marker_e83190313d756047c5624d9052b6e0ab = L.marker(
+                [35.0013626, -80.72542630000001],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_ef51a7c7791b8b2e61684a6296d89b0f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_26b3a7fe25392bf05faad3fc2a509b72 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f2c2e112931766390ec3cbed4efb510c = $(`<div id="html_f2c2e112931766390ec3cbed4efb510c" style="width: 100.0%; height: 100.0%;">     <b>WEDDINGTON HIGH SCHOOL</b><br>     Adviser: Anna Waldrup<br>     Yearbook Time: 11:52-1:22     </div>`)[0];
+                popup_26b3a7fe25392bf05faad3fc2a509b72.setContent(html_f2c2e112931766390ec3cbed4efb510c);
+            
+        
+
+        marker_e83190313d756047c5624d9052b6e0ab.bindPopup(popup_26b3a7fe25392bf05faad3fc2a509b72)
+        ;
+
+        
+    
+    
+            marker_e83190313d756047c5624d9052b6e0ab.bindTooltip(
+                `<div>
+                     WEDDINGTON HIGH SCHOOL
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_e83190313d756047c5624d9052b6e0ab.setIcon(icon_ef51a7c7791b8b2e61684a6296d89b0f);
+            
+    
+            var marker_6bf78d503614d1ba781af9e67137f85b = L.marker(
+                [35.0031438, -80.7203652],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_c25186e99aa9e5804ed2c9c62c56c927 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a706e83a2852e93ac38d4ab60b2e49fd = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_051adde85562bad7b084e19117d10bd8 = $(`<div id="html_051adde85562bad7b084e19117d10bd8" style="width: 100.0%; height: 100.0%;">     <b>WEDDINGTON MIDDLE SCHOOL</b><br>     Adviser: Amy Rogers<br>     Yearbook Time: N/A     </div>`)[0];
+                popup_a706e83a2852e93ac38d4ab60b2e49fd.setContent(html_051adde85562bad7b084e19117d10bd8);
+            
+        
+
+        marker_6bf78d503614d1ba781af9e67137f85b.bindPopup(popup_a706e83a2852e93ac38d4ab60b2e49fd)
+        ;
+
+        
+    
+    
+            marker_6bf78d503614d1ba781af9e67137f85b.bindTooltip(
+                `<div>
+                     WEDDINGTON MIDDLE SCHOOL
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_6bf78d503614d1ba781af9e67137f85b.setIcon(icon_c25186e99aa9e5804ed2c9c62c56c927);
+            
+    
+            var marker_1462133d2e21960cfe33bba3e575063d = L.marker(
+                [35.8863705, -81.5904869],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_a090bf6d6f227ffa0e814b563132de53 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_563a9038830d00f9091818da9d37dfe4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3af0e16f2ebdbbef9f8ffcbe6e6c9d22 = $(`<div id="html_3af0e16f2ebdbbef9f8ffcbe6e6c9d22" style="width: 100.0%; height: 100.0%;">     <b>WEST CALDWELL HIGH SCHOOL</b><br>     Adviser: Tara Blake<br>     Yearbook Time: 11:00-12:30     </div>`)[0];
+                popup_563a9038830d00f9091818da9d37dfe4.setContent(html_3af0e16f2ebdbbef9f8ffcbe6e6c9d22);
+            
+        
+
+        marker_1462133d2e21960cfe33bba3e575063d.bindPopup(popup_563a9038830d00f9091818da9d37dfe4)
+        ;
+
+        
+    
+    
+            marker_1462133d2e21960cfe33bba3e575063d.bindTooltip(
+                `<div>
+                     WEST CALDWELL HIGH SCHOOL
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_1462133d2e21960cfe33bba3e575063d.setIcon(icon_a090bf6d6f227ffa0e814b563132de53);
+            
+    
+            var marker_fa9e358b78fa30398323d2294d1ea3be = L.marker(
+                [35.7930645, -80.9916336],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_a7112a2ce998db2616ce0796bfcc5e09 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c5237415b27430c46688b818f3d37074 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_209fe7bfaa2e0ac6f4f6570306621cc7 = $(`<div id="html_209fe7bfaa2e0ac6f4f6570306621cc7" style="width: 100.0%; height: 100.0%;">     <b>WEST IREDELL HIGH SCHOOL</b><br>     Adviser: Benjamin Bevins<br>     Yearbook Time: 9:55 AM-10:30 homeroom, 10:35-11:55 yearbook     </div>`)[0];
+                popup_c5237415b27430c46688b818f3d37074.setContent(html_209fe7bfaa2e0ac6f4f6570306621cc7);
+            
+        
+
+        marker_fa9e358b78fa30398323d2294d1ea3be.bindPopup(popup_c5237415b27430c46688b818f3d37074)
+        ;
+
+        
+    
+    
+            marker_fa9e358b78fa30398323d2294d1ea3be.bindTooltip(
+                `<div>
+                     WEST IREDELL HIGH SCHOOL
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_fa9e358b78fa30398323d2294d1ea3be.setIcon(icon_a7112a2ce998db2616ce0796bfcc5e09);
+            
+    
+            var marker_360070b757f6094aaf4a5855f0186d07 = L.marker(
+                [35.4910544, -81.0138796],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_5f86b609c75ea8c90fd914141b3016b7 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_cd7e5b9ad0a7d951c5ac56248826a5f9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6c1c7a49e305ce4a838171a12198323d = $(`<div id="html_6c1c7a49e305ce4a838171a12198323d" style="width: 100.0%; height: 100.0%;">     <b>WEST LAKE PREPARATORY ACADEMY</b><br>     Adviser: Samantha Font<br>     Yearbook Time: N/A     </div>`)[0];
+                popup_cd7e5b9ad0a7d951c5ac56248826a5f9.setContent(html_6c1c7a49e305ce4a838171a12198323d);
+            
+        
+
+        marker_360070b757f6094aaf4a5855f0186d07.bindPopup(popup_cd7e5b9ad0a7d951c5ac56248826a5f9)
+        ;
+
+        
+    
+    
+            marker_360070b757f6094aaf4a5855f0186d07.bindTooltip(
+                `<div>
+                     WEST LAKE PREPARATORY ACADEMY
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_360070b757f6094aaf4a5855f0186d07.setIcon(icon_5f86b609c75ea8c90fd914141b3016b7);
+            
+    
+            var marker_9e0048c19da46ce3aa16d9bb6360e67b = L.marker(
+                [35.4853579, -81.3897733],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_4ebe27887f47655f672e2a04d0d34c08 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3cd153eff5a15db181782e2b8aaa2c89 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_59f63efa2ad7087109eb0fb67de3bd83 = $(`<div id="html_59f63efa2ad7087109eb0fb67de3bd83" style="width: 100.0%; height: 100.0%;">     <b>WEST LINCOLN HIGH SCHOOL</b><br>     Adviser: Kathy Beam<br>     Yearbook Time: 11:35-1:30     </div>`)[0];
+                popup_3cd153eff5a15db181782e2b8aaa2c89.setContent(html_59f63efa2ad7087109eb0fb67de3bd83);
+            
+        
+
+        marker_9e0048c19da46ce3aa16d9bb6360e67b.bindPopup(popup_3cd153eff5a15db181782e2b8aaa2c89)
+        ;
+
+        
+    
+    
+            marker_9e0048c19da46ce3aa16d9bb6360e67b.bindTooltip(
+                `<div>
+                     WEST LINCOLN HIGH SCHOOL
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_9e0048c19da46ce3aa16d9bb6360e67b.setIcon(icon_4ebe27887f47655f672e2a04d0d34c08);
+            
+    
+            var marker_718b60fe4100d8ba100861e4685e77f3 = L.marker(
+                [35.4469672, -80.618307],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_20175bc6b4526ebefc9383f4af465b61 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ac55d2511e83a8ea703738f8a6955ccb = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_31d3ad76c47097d6f56f3d9c9e1aabaa = $(`<div id="html_31d3ad76c47097d6f56f3d9c9e1aabaa" style="width: 100.0%; height: 100.0%;">     <b>WINECOFF ELEMENTARY SCHOOL</b><br>     Adviser: Stephanie Newbrough<br>     Yearbook Time: N/A     </div>`)[0];
+                popup_ac55d2511e83a8ea703738f8a6955ccb.setContent(html_31d3ad76c47097d6f56f3d9c9e1aabaa);
+            
+        
+
+        marker_718b60fe4100d8ba100861e4685e77f3.bindPopup(popup_ac55d2511e83a8ea703738f8a6955ccb)
+        ;
+
+        
+    
+    
+            marker_718b60fe4100d8ba100861e4685e77f3.bindTooltip(
+                `<div>
+                     WINECOFF ELEMENTARY SCHOOL
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_718b60fe4100d8ba100861e4685e77f3.setIcon(icon_20175bc6b4526ebefc9383f4af465b61);
+            
+    
+            var marker_fdd055101fbdc7fd83e001b5b51ab7be = L.marker(
+                [35.5693114, -80.92164290000001],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_1aa2d10fcb89519add66dcb1401435a7 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_28d9029b26eede265ff042f8decafca2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_fd07e31c0db17525f9255564c908069a = $(`<div id="html_fd07e31c0db17525f9255564c908069a" style="width: 100.0%; height: 100.0%;">     <b>WOODLAND HEIGHTS MIDDLE SCHOOL</b><br>     Adviser: Natasha Torpy<br>     Yearbook Time: 2:35 -3:20     </div>`)[0];
+                popup_28d9029b26eede265ff042f8decafca2.setContent(html_fd07e31c0db17525f9255564c908069a);
+            
+        
+
+        marker_fdd055101fbdc7fd83e001b5b51ab7be.bindPopup(popup_28d9029b26eede265ff042f8decafca2)
+        ;
+
+        
+    
+    
+            marker_fdd055101fbdc7fd83e001b5b51ab7be.bindTooltip(
+                `<div>
+                     WOODLAND HEIGHTS MIDDLE SCHOOL
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_fdd055101fbdc7fd83e001b5b51ab7be.setIcon(icon_1aa2d10fcb89519add66dcb1401435a7);
+            
+    
+            var marker_f338797f5a4208abccf4df12ac0039bd = L.marker(
+                [35.5191929, -80.8351504],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_fd0afa41a0fe3b69dd12878c2c7bb5df = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a597fdb76bc1a880fbb7fb69916a22e4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_fdb2c9485d99fbb476ce5a6408498ef0 = $(`<div id="html_fdb2c9485d99fbb476ce5a6408498ef0" style="width: 100.0%; height: 100.0%;">     <b>WOODLAWN SCHOOL</b><br>     Adviser: Michael Perry<br>     Yearbook Time: N/A     </div>`)[0];
+                popup_a597fdb76bc1a880fbb7fb69916a22e4.setContent(html_fdb2c9485d99fbb476ce5a6408498ef0);
+            
+        
+
+        marker_f338797f5a4208abccf4df12ac0039bd.bindPopup(popup_a597fdb76bc1a880fbb7fb69916a22e4)
+        ;
+
+        
+    
+    
+            marker_f338797f5a4208abccf4df12ac0039bd.bindTooltip(
+                `<div>
+                     WOODLAWN SCHOOL
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_f338797f5a4208abccf4df12ac0039bd.setIcon(icon_fd0afa41a0fe3b69dd12878c2c7bb5df);
+            
+    
+            var marker_2192799cacd45c3b6857f00cb70f9926 = L.marker(
+                [35.6448922, -81.0854702],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_054c76befa751086270f01ccf72a8f2f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4eca1cafcde085e6dc5418a71aff837c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e58bc4e3d674553239265e73d5685d12 = $(`<div id="html_e58bc4e3d674553239265e73d5685d12" style="width: 100.0%; height: 100.0%;">     <b>BANDYS HIGH SCHOOL</b><br>     Adviser: Allie Scaggs<br>     Yearbook Time: all day     </div>`)[0];
+                popup_4eca1cafcde085e6dc5418a71aff837c.setContent(html_e58bc4e3d674553239265e73d5685d12);
+            
+        
+
+        marker_2192799cacd45c3b6857f00cb70f9926.bindPopup(popup_4eca1cafcde085e6dc5418a71aff837c)
+        ;
+
+        
+    
+    
+            marker_2192799cacd45c3b6857f00cb70f9926.bindTooltip(
+                `<div>
+                     BANDYS HIGH SCHOOL
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_2192799cacd45c3b6857f00cb70f9926.setIcon(icon_054c76befa751086270f01ccf72a8f2f);
+            
+    
+            var marker_c01e11a409d7eb2a29753cb11bfc3b14 = L.marker(
+                [35.0889231, -80.8512714],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_eaa0ca6990cc41b6aa748956ca296ef5 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e7632f353f11b6d7edccb146bd0493f1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1fba8eaeef0160b387e8c41cb92c99e2 = $(`<div id="html_1fba8eaeef0160b387e8c41cb92c99e2" style="width: 100.0%; height: 100.0%;">     <b>CHARLOTTE CATHOLIC HIGH SCHOOL</b><br>     Adviser: Bridget Simpson<br>     Yearbook Time: 1:45-2:35     </div>`)[0];
+                popup_e7632f353f11b6d7edccb146bd0493f1.setContent(html_1fba8eaeef0160b387e8c41cb92c99e2);
+            
+        
+
+        marker_c01e11a409d7eb2a29753cb11bfc3b14.bindPopup(popup_e7632f353f11b6d7edccb146bd0493f1)
+        ;
+
+        
+    
+    
+            marker_c01e11a409d7eb2a29753cb11bfc3b14.bindTooltip(
+                `<div>
+                     CHARLOTTE CATHOLIC HIGH SCHOOL
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_c01e11a409d7eb2a29753cb11bfc3b14.setIcon(icon_eaa0ca6990cc41b6aa748956ca296ef5);
+            
+    
+            var marker_71220787f8959fd31970ee3be4174b9c = L.marker(
+                [35.0799032, -80.7735004],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_f8be30eb0c44b4147b68845357bdd4ba = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_08d8649a130e54e931ca7e3133d0e7cd = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_682ab335a01ce74482977c85a7518396 = $(`<div id="html_682ab335a01ce74482977c85a7518396" style="width: 100.0%; height: 100.0%;">     <b>CHARLOTTE LATIN SCHOOL</b><br>     Adviser: Lori Davis<br>     Yearbook Time: N/A     </div>`)[0];
+                popup_08d8649a130e54e931ca7e3133d0e7cd.setContent(html_682ab335a01ce74482977c85a7518396);
+            
+        
+
+        marker_71220787f8959fd31970ee3be4174b9c.bindPopup(popup_08d8649a130e54e931ca7e3133d0e7cd)
+        ;
+
+        
+    
+    
+            marker_71220787f8959fd31970ee3be4174b9c.bindTooltip(
+                `<div>
+                     CHARLOTTE LATIN SCHOOL
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_71220787f8959fd31970ee3be4174b9c.setIcon(icon_f8be30eb0c44b4147b68845357bdd4ba);
+            
+    
+            var marker_57b373d6c9a059ed43d2e32d25cb192e = L.marker(
+                [35.118546, -80.7319768],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_2a0ebecd34a19794a498d6e8131852fc = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_627b11b77cc41f144ad840028716f14e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a034c1c9aacad32cb9f7613659c71349 = $(`<div id="html_a034c1c9aacad32cb9f7613659c71349" style="width: 100.0%; height: 100.0%;">     <b>COVENANT DAY SCHOOL</b><br>     Adviser: Lisa Piatt<br>     Yearbook Time: N/A     </div>`)[0];
+                popup_627b11b77cc41f144ad840028716f14e.setContent(html_a034c1c9aacad32cb9f7613659c71349);
+            
+        
+
+        marker_57b373d6c9a059ed43d2e32d25cb192e.bindPopup(popup_627b11b77cc41f144ad840028716f14e)
+        ;
+
+        
+    
+    
+            marker_57b373d6c9a059ed43d2e32d25cb192e.bindTooltip(
+                `<div>
+                     COVENANT DAY SCHOOL
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_57b373d6c9a059ed43d2e32d25cb192e.setIcon(icon_2a0ebecd34a19794a498d6e8131852fc);
+            
+    
+            var marker_421c0c9d58c34d8c26eea4cfa50a7883 = L.marker(
+                [35.4543179, -81.0258826],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_0a1712a9e16253eddfbe2168923c0fa3 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_766fba5e0c2940ca08483add12718800 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3a45a365430af84b3abe54ccfa1cce40 = $(`<div id="html_3a45a365430af84b3abe54ccfa1cce40" style="width: 100.0%; height: 100.0%;">     <b>EAST LINCOLN HIGH SCHOOL</b><br>     Adviser: Macie Brown Salzwedel<br>     Yearbook Time: 11:35-1:30     </div>`)[0];
+                popup_766fba5e0c2940ca08483add12718800.setContent(html_3a45a365430af84b3abe54ccfa1cce40);
+            
+        
+
+        marker_421c0c9d58c34d8c26eea4cfa50a7883.bindPopup(popup_766fba5e0c2940ca08483add12718800)
+        ;
+
+        
+    
+    
+            marker_421c0c9d58c34d8c26eea4cfa50a7883.bindTooltip(
+                `<div>
+                     EAST LINCOLN HIGH SCHOOL
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_421c0c9d58c34d8c26eea4cfa50a7883.setIcon(icon_0a1712a9e16253eddfbe2168923c0fa3);
+            
+    
+            var marker_44b02b35a1b9a2826db9339d52998c80 = L.marker(
+                [35.6164784, -81.37190629999999],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_5c876d1344e97f9212fadfec13d0c9ec = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_dc34d4f39f382a32a604391f077a9a4d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6cce40c922d64ecd94637b1339c73344 = $(`<div id="html_6cce40c922d64ecd94637b1339c73344" style="width: 100.0%; height: 100.0%;">     <b>FRED T FOARD HIGH SCHOOL</b><br>     Adviser: Joshua Farris<br>     Yearbook Time: 9:00-10:30     </div>`)[0];
+                popup_dc34d4f39f382a32a604391f077a9a4d.setContent(html_6cce40c922d64ecd94637b1339c73344);
+            
+        
+
+        marker_44b02b35a1b9a2826db9339d52998c80.bindPopup(popup_dc34d4f39f382a32a604391f077a9a4d)
+        ;
+
+        
+    
+    
+            marker_44b02b35a1b9a2826db9339d52998c80.bindTooltip(
+                `<div>
+                     FRED T FOARD HIGH SCHOOL
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_44b02b35a1b9a2826db9339d52998c80.setIcon(icon_5c876d1344e97f9212fadfec13d0c9ec);
+            
+    
+            var marker_9dc813961a3f0d83df4418005ccfc293 = L.marker(
+                [35.3113393, -80.6346926],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_b5f43f3e457a923a11d804b66fb9f841 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_51737c22fe234d7ba0c7336d6a28d11d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f6404f4215868d85437d73aa66349290 = $(`<div id="html_f6404f4215868d85437d73aa66349290" style="width: 100.0%; height: 100.0%;">     <b>HICKORY RIDGE HIGH SCHOOL</b><br>     Adviser: Kelly Giddings<br>     Yearbook Time: 10:37-12:39     </div>`)[0];
+                popup_51737c22fe234d7ba0c7336d6a28d11d.setContent(html_f6404f4215868d85437d73aa66349290);
+            
+        
+
+        marker_9dc813961a3f0d83df4418005ccfc293.bindPopup(popup_51737c22fe234d7ba0c7336d6a28d11d)
+        ;
+
+        
+    
+    
+            marker_9dc813961a3f0d83df4418005ccfc293.bindTooltip(
+                `<div>
+                     HICKORY RIDGE HIGH SCHOOL
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_9dc813961a3f0d83df4418005ccfc293.setIcon(icon_b5f43f3e457a923a11d804b66fb9f841);
+            
+    
+            var marker_d18c5ec8bf05a1e6bda1344d7f56ff22 = L.marker(
+                [35.3933984, -80.835989],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_77c795140f5a3bd888c42b44b258a858 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e8041f9fdd98b18877834a9b0fd9ee5a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_df5ccaeab13d9162c8cca3e77bb65037 = $(`<div id="html_df5ccaeab13d9162c8cca3e77bb65037" style="width: 100.0%; height: 100.0%;">     <b>LAKE NORMAN CHARTER HIGH SCHOOL</b><br>     Adviser: Tiffany Cavicchia<br>     Yearbook Time: N/A     </div>`)[0];
+                popup_e8041f9fdd98b18877834a9b0fd9ee5a.setContent(html_df5ccaeab13d9162c8cca3e77bb65037);
+            
+        
+
+        marker_d18c5ec8bf05a1e6bda1344d7f56ff22.bindPopup(popup_e8041f9fdd98b18877834a9b0fd9ee5a)
+        ;
+
+        
+    
+    
+            marker_d18c5ec8bf05a1e6bda1344d7f56ff22.bindTooltip(
+                `<div>
+                     LAKE NORMAN CHARTER HIGH SCHOOL
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_d18c5ec8bf05a1e6bda1344d7f56ff22.setIcon(icon_77c795140f5a3bd888c42b44b258a858);
+            
+    
+            var marker_fe4dd4a8c7c3f335ac3b8211fd424439 = L.marker(
+                [35.4250096, -80.8429553],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_4f86801c3cdb89a782f0be2d00efe1c5 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_83d296dcdcf8b6b6f908968a3c14225e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_adab96cdb867cab88220f172acee8b04 = $(`<div id="html_adab96cdb867cab88220f172acee8b04" style="width: 100.0%; height: 100.0%;">     <b>LAKE NORMAN CHARTER MIDDLE SCHOOL</b><br>     Adviser: Heather Colberg<br>     Yearbook Time: N/A     </div>`)[0];
+                popup_83d296dcdcf8b6b6f908968a3c14225e.setContent(html_adab96cdb867cab88220f172acee8b04);
+            
+        
+
+        marker_fe4dd4a8c7c3f335ac3b8211fd424439.bindPopup(popup_83d296dcdcf8b6b6f908968a3c14225e)
+        ;
+
+        
+    
+    
+            marker_fe4dd4a8c7c3f335ac3b8211fd424439.bindTooltip(
+                `<div>
+                     LAKE NORMAN CHARTER MIDDLE SCHOOL
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_fe4dd4a8c7c3f335ac3b8211fd424439.setIcon(icon_4f86801c3cdb89a782f0be2d00efe1c5);
+            
+    
+            var marker_8c31dc7b8d878f62973f013556a32a8c = L.marker(
+                [35.3809491, -80.8700736],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_bc735ccba15ed87b8f8372c9aca68ccd = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_9f6c200f3cab75df488ca599a91d1be8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ad628822239e83d7ad70673bdc685704 = $(`<div id="html_ad628822239e83d7ad70673bdc685704" style="width: 100.0%; height: 100.0%;">     <b>LAKE NORMAN CHARTER ELEMENTARY SCHOOL</b><br>     Adviser: nan<br>     Yearbook Time: N/A     </div>`)[0];
+                popup_9f6c200f3cab75df488ca599a91d1be8.setContent(html_ad628822239e83d7ad70673bdc685704);
+            
+        
+
+        marker_8c31dc7b8d878f62973f013556a32a8c.bindPopup(popup_9f6c200f3cab75df488ca599a91d1be8)
+        ;
+
+        
+    
+    
+            marker_8c31dc7b8d878f62973f013556a32a8c.bindTooltip(
+                `<div>
+                     LAKE NORMAN CHARTER ELEMENTARY SCHOOL
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_8c31dc7b8d878f62973f013556a32a8c.setIcon(icon_bc735ccba15ed87b8f8372c9aca68ccd);
+            
+    
+            var marker_8c5aade89e21791fbe8b342d7cb74d87 = L.marker(
+                [35.4865403, -80.9977672],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_3660357acbea12a1f12b035258549518 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_25ce9c1a3bc7f03d76d620465cfc2415 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6f0898fdf9e473cf073a314994a3344c = $(`<div id="html_6f0898fdf9e473cf073a314994a3344c" style="width: 100.0%; height: 100.0%;">     <b>LINCOLN CHARTER HIGH SCHOOL</b><br>     Adviser: Taylor Helms<br>     Yearbook Time: N/A     </div>`)[0];
+                popup_25ce9c1a3bc7f03d76d620465cfc2415.setContent(html_6f0898fdf9e473cf073a314994a3344c);
+            
+        
+
+        marker_8c5aade89e21791fbe8b342d7cb74d87.bindPopup(popup_25ce9c1a3bc7f03d76d620465cfc2415)
+        ;
+
+        
+    
+    
+            marker_8c5aade89e21791fbe8b342d7cb74d87.bindTooltip(
+                `<div>
+                     LINCOLN CHARTER HIGH SCHOOL
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_8c5aade89e21791fbe8b342d7cb74d87.setIcon(icon_3660357acbea12a1f12b035258549518);
+            
+    
+            var marker_d961d7a31a1d63c523a77e8443e2dbd3 = L.marker(
+                [35.4794319, -81.2604872],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_cd639dd457dcc1becd881f92fc10ae53 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_65c93fad96c8a3bc7bc772b3278291bd = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2fd8d0861f8301b981b335b27df73ba4 = $(`<div id="html_2fd8d0861f8301b981b335b27df73ba4" style="width: 100.0%; height: 100.0%;">     <b>LINCOLNTON HIGH SCHOOL</b><br>     Adviser: Courtney Martin<br>     Yearbook Time: 12:35-1:05     </div>`)[0];
+                popup_65c93fad96c8a3bc7bc772b3278291bd.setContent(html_2fd8d0861f8301b981b335b27df73ba4);
+            
+        
+
+        marker_d961d7a31a1d63c523a77e8443e2dbd3.bindPopup(popup_65c93fad96c8a3bc7bc772b3278291bd)
+        ;
+
+        
+    
+    
+            marker_d961d7a31a1d63c523a77e8443e2dbd3.bindTooltip(
+                `<div>
+                     LINCOLNTON HIGH SCHOOL
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_d961d7a31a1d63c523a77e8443e2dbd3.setIcon(icon_cd639dd457dcc1becd881f92fc10ae53);
+            
+    
+            var marker_32a7c2faf06e2a3659eefb54ff939672 = L.marker(
+                [35.3649295, -80.7692434],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_40335fe2d663c4a08e8934cd64ff2e14 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_647178eb14257c56d1d3ace2788438c9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_730a6bb27cbd50121cdbd0b8487f0683 = $(`<div id="html_730a6bb27cbd50121cdbd0b8487f0683" style="width: 100.0%; height: 100.0%;">     <b>MALLARD CREEK HIGH SCHOOL</b><br>     Adviser: Kody Hall/Angela Mincey<br>     Yearbook Time: 10:45-12:45     </div>`)[0];
+                popup_647178eb14257c56d1d3ace2788438c9.setContent(html_730a6bb27cbd50121cdbd0b8487f0683);
+            
+        
+
+        marker_32a7c2faf06e2a3659eefb54ff939672.bindPopup(popup_647178eb14257c56d1d3ace2788438c9)
+        ;
+
+        
+    
+    
+            marker_32a7c2faf06e2a3659eefb54ff939672.bindTooltip(
+                `<div>
+                     MALLARD CREEK HIGH SCHOOL
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_32a7c2faf06e2a3659eefb54ff939672.setIcon(icon_40335fe2d663c4a08e8934cd64ff2e14);
+            
+    
+            var marker_451930203a5e753ee78b4c6b0f4ce930 = L.marker(
+                [34.9734326, -80.7933067],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_1f6baef68f92f0580b57cfd5a7176499 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_334ca7a0495f0754746e1f4eed9410be = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5ccb5c761fc979009a3290046aba0d6f = $(`<div id="html_5ccb5c761fc979009a3290046aba0d6f" style="width: 100.0%; height: 100.0%;">     <b>MARVIN RIDGE MIDDLE SCHOOL</b><br>     Adviser: Carmen Wallace<br>     Yearbook Time: N/A     </div>`)[0];
+                popup_334ca7a0495f0754746e1f4eed9410be.setContent(html_5ccb5c761fc979009a3290046aba0d6f);
+            
+        
+
+        marker_451930203a5e753ee78b4c6b0f4ce930.bindPopup(popup_334ca7a0495f0754746e1f4eed9410be)
+        ;
+
+        
+    
+    
+            marker_451930203a5e753ee78b4c6b0f4ce930.bindTooltip(
+                `<div>
+                     MARVIN RIDGE MIDDLE SCHOOL
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_451930203a5e753ee78b4c6b0f4ce930.setIcon(icon_1f6baef68f92f0580b57cfd5a7176499);
+            
+    
+            var marker_14cd7c947e1d23e91ea5afccb70cd876 = L.marker(
+                [35.5779172, -80.80191169999999],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_04e1af374bce1c5b67835fa53743e0b8 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c98eb85c0d21db69b09f661b82f168ff = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_24bdf45618c76dac1994d848dbdd0c11 = $(`<div id="html_24bdf45618c76dac1994d848dbdd0c11" style="width: 100.0%; height: 100.0%;">     <b>MOORESVILLE HIGH SCHOOL</b><br>     Adviser: Emily Phillips<br>     Yearbook Time: 11:35- 12:52     </div>`)[0];
+                popup_c98eb85c0d21db69b09f661b82f168ff.setContent(html_24bdf45618c76dac1994d848dbdd0c11);
+            
+        
+
+        marker_14cd7c947e1d23e91ea5afccb70cd876.bindPopup(popup_c98eb85c0d21db69b09f661b82f168ff)
+        ;
+
+        
+    
+    
+            marker_14cd7c947e1d23e91ea5afccb70cd876.bindTooltip(
+                `<div>
+                     MOORESVILLE HIGH SCHOOL
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_14cd7c947e1d23e91ea5afccb70cd876.setIcon(icon_04e1af374bce1c5b67835fa53743e0b8);
+            
+    
+            var marker_cec552deae71bbc17c254bea5726c802 = L.marker(
+                [35.407546, -80.48213369999999],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_92074dd24afdb920c5b6c20f19058b58 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_885d9a8e6bcbe6da2e249b164c9ddfed = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b41ea703cd8e57545361f9a5ef917751 = $(`<div id="html_b41ea703cd8e57545361f9a5ef917751" style="width: 100.0%; height: 100.0%;">     <b>MOUNT PLEASANT HIGH SCHOOL</b><br>     Adviser: Angela Schmitt<br>     Yearbook Time: 10:35-12:35     </div>`)[0];
+                popup_885d9a8e6bcbe6da2e249b164c9ddfed.setContent(html_b41ea703cd8e57545361f9a5ef917751);
+            
+        
+
+        marker_cec552deae71bbc17c254bea5726c802.bindPopup(popup_885d9a8e6bcbe6da2e249b164c9ddfed)
+        ;
+
+        
+    
+    
+            marker_cec552deae71bbc17c254bea5726c802.bindTooltip(
+                `<div>
+                     MOUNT PLEASANT HIGH SCHOOL
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_cec552deae71bbc17c254bea5726c802.setIcon(icon_92074dd24afdb920c5b6c20f19058b58);
+            
+    
+            var marker_d9c7fec21dbb810072295bcbfc28d631 = L.marker(
+                [35.67872560000001, -81.225033],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_d298f33e2731421cda87acc4b83f1a4e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_708be0bda88d59442e1596d861a34423 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6d9bf5b3399b385803495a046cdf7f45 = $(`<div id="html_6d9bf5b3399b385803495a046cdf7f45" style="width: 100.0%; height: 100.0%;">     <b>NEWTON-CONOVER HIGH SCHOOL</b><br>     Adviser: Paiton Hall<br>     Yearbook Time: 11:25-1:20     </div>`)[0];
+                popup_708be0bda88d59442e1596d861a34423.setContent(html_6d9bf5b3399b385803495a046cdf7f45);
+            
+        
+
+        marker_d9c7fec21dbb810072295bcbfc28d631.bindPopup(popup_708be0bda88d59442e1596d861a34423)
+        ;
+
+        
+    
+    
+            marker_d9c7fec21dbb810072295bcbfc28d631.bindTooltip(
+                `<div>
+                     NEWTON-CONOVER HIGH SCHOOL
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_d9c7fec21dbb810072295bcbfc28d631.setIcon(icon_d298f33e2731421cda87acc4b83f1a4e);
+            
+    
+            var marker_7d3c4889167d5d236db84245eca0c605 = L.marker(
+                [35.4519075, -80.6639038],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_8202d2c323e6adcd1e609daed86c712a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_45b3885e2017958b27d2e5bd5c9fb291 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_939152061c9254cf0cf39ac16ac7eee1 = $(`<div id="html_939152061c9254cf0cf39ac16ac7eee1" style="width: 100.0%; height: 100.0%;">     <b>NORTHWEST CABARRUS HIGH SCHOOL</b><br>     Adviser: Taylor Case<br>     Yearbook Time: 10:51-12:43     </div>`)[0];
+                popup_45b3885e2017958b27d2e5bd5c9fb291.setContent(html_939152061c9254cf0cf39ac16ac7eee1);
+            
+        
+
+        marker_7d3c4889167d5d236db84245eca0c605.bindPopup(popup_45b3885e2017958b27d2e5bd5c9fb291)
+        ;
+
+        
+    
+    
+            marker_7d3c4889167d5d236db84245eca0c605.bindTooltip(
+                `<div>
+                     NORTHWEST CABARRUS HIGH SCHOOL
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_7d3c4889167d5d236db84245eca0c605.setIcon(icon_8202d2c323e6adcd1e609daed86c712a);
+            
+    
+            var marker_9896604e8deb5dcdc78286c271994567 = L.marker(
+                [35.4291729, -80.93638849999999],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_208d8c8f12fa6bc1074d951d479ad775 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_9dbab8014795f53a73926c962a1898d1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1b096660f4628d856d9c35e9e8a47f2f = $(`<div id="html_1b096660f4628d856d9c35e9e8a47f2f" style="width: 100.0%; height: 100.0%;">     <b>SOUTHLAKE CHRISTIAN ACADEMY</b><br>     Adviser: Lisa McConnell<br>     Yearbook Time: N/A     </div>`)[0];
+                popup_9dbab8014795f53a73926c962a1898d1.setContent(html_1b096660f4628d856d9c35e9e8a47f2f);
+            
+        
+
+        marker_9896604e8deb5dcdc78286c271994567.bindPopup(popup_9dbab8014795f53a73926c962a1898d1)
+        ;
+
+        
+    
+    
+            marker_9896604e8deb5dcdc78286c271994567.bindTooltip(
+                `<div>
+                     SOUTHLAKE CHRISTIAN ACADEMY
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_9896604e8deb5dcdc78286c271994567.setIcon(icon_208d8c8f12fa6bc1074d951d479ad775);
+            
+    
+            var marker_806dd17dba38dc358ee816ebb9e7a48f = L.marker(
+                [35.401282, -80.6465613],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_d73f09dccc0e971216210680b1b6f937 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3ebf32aa7df40641881504782b303399 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_78d6f7ac90dcb5c11f21de3954204061 = $(`<div id="html_78d6f7ac90dcb5c11f21de3954204061" style="width: 100.0%; height: 100.0%;">     <b>WEST CABARRUS HIGH SCHOOL</b><br>     Adviser: Mandy Eudy<br>     Yearbook Time: 10:30-12:30     </div>`)[0];
+                popup_3ebf32aa7df40641881504782b303399.setContent(html_78d6f7ac90dcb5c11f21de3954204061);
+            
+        
+
+        marker_806dd17dba38dc358ee816ebb9e7a48f.bindPopup(popup_3ebf32aa7df40641881504782b303399)
+        ;
+
+        
+    
+    
+            marker_806dd17dba38dc358ee816ebb9e7a48f.bindTooltip(
+                `<div>
+                     WEST CABARRUS HIGH SCHOOL
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_806dd17dba38dc358ee816ebb9e7a48f.setIcon(icon_d73f09dccc0e971216210680b1b6f937);
+            
+    
+            var marker_aed9f8fbe9716182489a747454c8b58d = L.marker(
+                [35.4680457, -80.828306],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_d0b8b91806661a8a263623bd8fd4e7db = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ae95424f44708e73007935ed0d49801b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4b20c23be50ebafcca24ab2c0627363b = $(`<div id="html_4b20c23be50ebafcca24ab2c0627363b" style="width: 100.0%; height: 100.0%;">     <b>WILLIAM A. HOUGH HIGH SCHOOL</b><br>     Adviser: Charlotte Taylor<br>     Yearbook Time: N/A     </div>`)[0];
+                popup_ae95424f44708e73007935ed0d49801b.setContent(html_4b20c23be50ebafcca24ab2c0627363b);
+            
+        
+
+        marker_aed9f8fbe9716182489a747454c8b58d.bindPopup(popup_ae95424f44708e73007935ed0d49801b)
+        ;
+
+        
+    
+    
+            marker_aed9f8fbe9716182489a747454c8b58d.bindTooltip(
+                `<div>
+                     WILLIAM A. HOUGH HIGH SCHOOL
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_aed9f8fbe9716182489a747454c8b58d.setIcon(icon_d0b8b91806661a8a263623bd8fd4e7db);
+            
+    
+            var marker_5ddcbfbabbe90e0a78742310dbea4336 = L.marker(
+                [35.748857, -81.33202519999999],
+                {
+}
+            ).addTo(feature_group_fc2d0aad82434b7e2f3d8a745701e397);
+        
+    
+            var icon_5cdf3965c54ff9ca152ec7f16f52a393 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "circle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_753c4048ee9554c285c28727a7f42a36 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d01e8649baa9be12c367c859d51638c6 = $(`<div id="html_d01e8649baa9be12c367c859d51638c6" style="width: 100.0%; height: 100.0%;">     <b>HICKORY HIGH SCHOOL</b><br>     Adviser: Reileigh Brown<br>     Yearbook Time: N/A     </div>`)[0];
+                popup_753c4048ee9554c285c28727a7f42a36.setContent(html_d01e8649baa9be12c367c859d51638c6);
+            
+        
+
+        marker_5ddcbfbabbe90e0a78742310dbea4336.bindPopup(popup_753c4048ee9554c285c28727a7f42a36)
+        ;
+
+        
+    
+    
+            marker_5ddcbfbabbe90e0a78742310dbea4336.bindTooltip(
+                `<div>
+                     HICKORY HIGH SCHOOL
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_5ddcbfbabbe90e0a78742310dbea4336.setIcon(icon_5cdf3965c54ff9ca152ec7f16f52a393);
+            
+    
+            feature_group_fc2d0aad82434b7e2f3d8a745701e397.addTo(map_0f2170718980e9c5669f8b34022672b9);
+        
+    
+            var feature_group_fc2d0aad82434b7e2f3d8a745701e397searchControl = new L.Control.Search({
+                layer: feature_group_fc2d0aad82434b7e2f3d8a745701e397,
+                
+                propertyName: 'School Name',
+                
+                collapsed: false,
+                textPlaceholder: 'Search for a school...',
+                position:'topleft',
+            
+                initial: false,
+                
+                hideMarkerOnCollapse: true
+            
+                });
+                feature_group_fc2d0aad82434b7e2f3d8a745701e397searchControl.on('search:locationfound', function(e) {
+                    feature_group_fc2d0aad82434b7e2f3d8a745701e397.setStyle(function(feature){
+                        return feature.properties.style
+                    })
+                    
+                    if(e.layer._popup)
+                        e.layer.openPopup();
+                })
+                feature_group_fc2d0aad82434b7e2f3d8a745701e397searchControl.on('search:collapsed', function(e) {
+                        feature_group_fc2d0aad82434b7e2f3d8a745701e397.setStyle(function(feature){
+                            return feature.properties.style
+                    });
+                });
+            map_0f2170718980e9c5669f8b34022672b9.addControl( feature_group_fc2d0aad82434b7e2f3d8a745701e397searchControl );
+
+        
+</script>
+</html>
